@@ -1,0 +1,736 @@
+\_sh v3.0  400  Text
+
+\id Bulang Mountain Trip
+
+\ref Trip.001
+\tx sɪp hok hao  ɔn  a   ɯtti ila     daniɛn siaohə ɛn iŋ      laha ti  juŋ
+\mb sɪp hok hao  ɔn  a   ɯtti ila     daniɛn siaohə ɛn iŋ      laha ti  juŋ
+\ge ten  six date that ?   1sg   Rebecca Danny   Ben     1pl v.motion play ?   locative
+\ps NUM  NUM N    DEM  PRT PRO   Nprop   Nprop   Nprop   PRO Vmot     V    PRO PREP
+
+\tx nja  ɛ
+\mb nja  ɛ
+\ge home 1pl
+\ps N    PRO
+\ft On the 16th, Rebecca, Danny, and Ben went to play at my home.
+\ref Trip.002
+\tx hɯɪt   ɛ  juŋ     meŋhai o     li̤     juŋ     kala̤ tɤi ɤ  tɯ
+\mb hɯɪt   ɛ  juŋ     meŋhai o     li̤     juŋ     kala̤ tɤi ɤ  tɯ
+\ge v.motion 1pl locative Menghai first V.motion locative street buy  ?   vegetable
+\ps Vmot     PRO PREP     Nprop   ADV   Vmot     PREP     N      V    PRT N
+
+\tx pʰik  pʰujtadʒɔŋ pʰikkʰɛu a   mɔ  lei  ti  tɤi pɔən
+\mb pʰik  pʰujtadʒɔŋ pʰikkʰɛu a   mɔ  lei  ti  tɤi pɔən
+\ge pepper xiao.mi.la     bell.pepper ?   ?    conj ?   buy  meat
+\ps N      N              N           PRT CONJ CONJ PRO V    N
+
+\ft First we went to Menghai, went to the market to buy vegetables, peppers, xiao mi la, bell peppers, and
+then we went to buy meat.
+\ref Trip.003
+\tx dʒɤt    ɛ  mɔ  lei  pʰat hɔət a   iŋ      hɯɪt   lei  hɯɪt   meŋhun
+\mb dʒɤt    ɛ  mɔ  lei  pʰat hɔət a   iŋ      hɯɪt   lei  hɯɪt   meŋhun
+\ge finished? 1pl ?    conj drive car    ?   v.motion v.motion conj v.motion Menghun
+\ps PRT       PRO CONJ CONJ V     N      PRT Vmot     Vmot     CONJ Vmot     Nprop
+
+\ft When we finished, we then went by car and arrived in Menghun.
+\ref Trip.004
+\tx daniɛn siaohə ka  tɤi kati som sompɪt     a
+\mb daniɛn siaohə ka  tɤi kati som sompɪt     a
+\ge Danny   Ben     3du buy  3du  eat sticky.rice ?
+\ps Nprop   Nprop   PRO V    PRO  V   N           PRT
+
+\ft Danny and Ben bought some sticky rice to eat.
+\ref Trip.005
+\tx ɯtti hɤi     jiao dianhua   fei  a
+\mb ɯtti hɤi     jiao dianhua   fei  a
+\ge 1sg   v.motion pay  telephone bill ?
+\ps PRO   Vmot     V    N         N    PRT
+\ft I went to pay the telephone bill.
+\ref Trip.006
+\tx a   mɔ  lei  ka  tɤi kunɔ kuaŋtʃuɛnʃue a
+\mb a   mɔ  lei  ka  tɤi kunɔ kuaŋtʃuɛnʃue a
+\ge ?   ?    conj ?   buy  umm   mineral.water    ?
+\ps PRT CONJ CONJ PRT V    FILL  N                PRT
+\ft And then we bought bottled water.
+\ref Trip.007
+\tx a   mɔ  lat  ɛ  lei  pʰat hɔət ti  iŋ
+\mb a   mɔ  lat  ɛ  lei  pʰat hɔət ti  iŋ
+\ge ?   ?    then 1pl conj drive car    ?   v.motion
+\ps PRT CONJ TEMP PRO CONJ V     N      PRO Vmot
+
+\ft And then we again went in our car.
+\ref Trip.008
+\tx ma   kʰa̤ kɔm ka  lɯ
+\mb ma   kʰa̤ kɔm ka  lɯ
+\ge oh!  road   very ?   bad
+\ps EXCL N      ADV  PRT Vst
+\ft Oh! The road was very bad.
+\ref Trip.009
+\tx hɯɪt   ɛ  juŋ     nja  ɛ  mɔ  lakakʰau ti  ta      pai   jɤnɔ
+\mb hɯɪt   ɛ  juŋ     nja  ɛ  mɔ  lakakʰau ti  ta      pai   jɤnɔ
+\ge v.motion 1pl locative home 1pl ?    about     one o'clock after like.that
+\ps Vmot     PRO PREP     N    PRO CONJ ADV       NUM N       ADV   ADV
+
+\ft When we arrived at my home, it was about a little past one o'clock, like that.
+\ref Trip.010
+\tx a   mɔ  dʒa ɛti som
+\mb a   mɔ  dʒa ɛti som
+\ge ?   ?    cook 1pl  eat
+\ps PRT CONJ V    PRO  V
+\ft And then we cooked lunch.
+\ref Trip.011
+\tx ma     ɛ  kɯɪn ɛ  kɛ dʒɯ mok
+\mb ma     ɛ  kɯɪn ɛ  kɛ dʒɯ mok
+\ge mother 1pl father 1pl 3pl also  locative
+\ps N      PRO N      PRO PRO ADV   V
+
+\ft My mom and dad were also there.
+\ref Trip.012
+\tx kɔmpɤ   hɯɪt   kɛ dʒum ʋɛ ti
+\mb kɔmpɤ   hɯɪt   kɛ dʒum ʋɛ ti
+\ge just.then v.motion 3pl from? work ?
+\ps TEMP      Vmot     PRO PREP  V    PRO
+
+\ft They had just come back from working.
+\ref Trip.013
+\tx kʰɔ ɛ  tɯ       kɤ̤ ti  la  tɯ       som ɛ
+\mb kʰɔ ɛ  tɯ       kɤ̤ ti  la  tɯ       som ɛ
+\ge fry   1pl vegetable boil  ?   ?   vegetable eat 1pl
+\ps V     PRO N         V     PRO PRT N         V   PRO
+\ft We fried vegetables, boiled vegetables, [and] ate.
+\ref Trip.014
+\tx sak  ɛ  som ti  lakakʰau ha   ta      kʰau ha   ta      mɔ
+\mb sak  ɛ  som ti  lakakʰau ha   ta      kʰau ha   ta      mɔ
+\ge full 1pl eat ?   about     five o'clock about five o'clock ?
+\ps Vst  PRO V   PRO ADV       NUM  N       ADV   NUM  N       CONJ
+\ft We were full about five o'clock, about five o'clock.
+\ref Trip.015
+\tx a   mɔ  lei  dʒɤt    ɛ  som ti  mɔ  lat  ɛ  hɤi     ɛɯ ti
+\mb a   mɔ  lei  dʒɤt    ɛ  som ti  mɔ  lat  ɛ  hɤi     ɛɯ ti
+\ge ?   ?    conj finished? 1pl eat ?   ?    then 1pl v.motion look ?
+\ps PRT CONJ CONJ PRT       PRO V   PRO CONJ TEMP PRO Vmot     V    PRO
+
+\tx kadʒɯ̤ ti
+\mb kadʒɯ̤ ti
+\ge talk      ?
+\ps V         PRO
+\ft And then after we finished eating then we went to look for people to talk to.
+\ref Trip.016
+\tx kɔ  iŋɤn   um    a   hɪt ka  hɔət ti  um    a
+\mb kɔ  iŋɤn   um    a   hɪt ka  hɔət ti  um    a
+\ge conj v.motion water ?   dry  ?   lack   ?   water ?
+\ps CONJ Vmot     N     PRT V    PRT V      PRO N     PRT
+
+\ft At the time we went, the water was dry, we lacked water.
+\ref Trip.017
+\tx ɛ  la   jɤ kana̤ maŋpɤt hai       ka  jɤ ta
+\mb ɛ  la   jɤ kana̤ maŋpɤt hai       ka  jɤ ta
+\ge 1pl want do  what   no/not   good.easy ?   do  ?
+\ps PRO V    V   N      NEG      V         PRT V   PRT
+\ft Whatever we wanted was not easy to do.
+\ref Trip.018
+\tx tapṳ ka  lei  ɪt  juŋ     nja  ɛ
+\mb tapṳ ka  lei  ɪt   juŋ     nja  ɛ
+\ge night  ?   conj sleep locative home 1pl
+\ps N      PRT CONJ V     PREP     N    PRO
+
+\ft At night we slept at my home.
+\ref Trip.019
+\tx ɔn  a   kasa     ka  iŋ      ɛ  daniɛn hɤi     tui  ɛn  iŋ      kunɔ
+\mb ɔn  a   kasa     ka  iŋ      ɛ  daniɛn hɤi     tui  ɛn  iŋ      kunɔ
+\ge that ?   next.day ?   v.motion 1pl Danny   v.motion take this v.motion umm
+\ps DEM  PRT ADV      PRT Vmot     PRO Nprop   Vmot     V    DEM  Vmot     FILL
+\tx iumpan ka         juŋ     goŋʃə
+\ge Jade   3sg.f.kids locative first - ***
+\ps Nprop  PRO        PRT      ADV   - ***
+\mb iumpan ka         juŋ     o     - *ŋʃə
+\ft Then the next day we went - Danny went to take Jade to Bulang Mountain.
+\ref Trip.020
+\tx a   mɔ  ɯtti siaohə ila     iŋ      juŋ     liŋ
+\mb a   mɔ  ɯtti siaohə ila     iŋ      juŋ     liŋ
+\ge ?   ?    1sg   Ben     Rebecca v.motion locative old
+\ps PRT CONJ PRO   Nprop   Nprop   Vmot     PREP     Vst
+\ft And then I, Ben, and Rebecca went to the old village.
+\ref Trip.021
+\tx tɛu ka  kʰa̤
+\mb tɛu ka  kʰa̤
+\ge walk ?   road
+\ps V    PRT N
+\ft We walked.
+\ref Trip.022
+\tx ila     la   ɤn satɤŋ
+\mb ila     la   ɤn satɤŋ
+\ge Rebecca want 3sg tired
+\ps Nprop   V    PRO Vst
+\ft Rebecca maybe was tired.
+\ref Trip.023
+\tx a   mɔ  kunɔ lat  pɤi   sɯ̤ ka  ɛn kalɤ
+\mb a   mɔ  kunɔ lat  pɤi   sɯ̤ ka  ɛn kalɤ
+\ge ?   ?    umm   then person cause ?   eat kalu
+\ps PRT CONJ FILL  TEMP N      V     PRT V   N
+
+\ft And then I made them eat "kalu."
+\ref Trip.024
+\tx ka  kʰɤn pɤi   ka  ɛn kalɤ a   mɔ  la  lei  ti  pipʰoktʃai
+\mb ka  kʰɤn pɤi   ka  ɛn kalɤ a   mɔ  la  lei  ti  pipʰoktʃai
+\ge ?   teach  person ?   eat kalu  ?   ?    ?   conj ?   piphochai
+\ps PRT V      N      PRT V   N     PRT CONJ PRT CONJ PRO N
+\ft I taught them to eat "kalu" and also "piphokchai."
+\ref Trip.025
+\tx tɤkati la  kani     siaohə la  jɤnni   ma   pɛtti kɔm pɛ huən ɛn kana̤ hɤn
+\mb tɤkati la  kani     siaohə la  jɤnni   ma   pɛtti kɔm pɛ huən ɛn kana̤ hɤn
+\ge a.lot   say this.way Ben     say this.way oh!  2pl    very 2pl seem  eat what   a.lot
+\ps ADV     V   ADV      Nprop   V   ADV      EXCL PRO    ADV  PRO V     V   N      ADV
+\ft "A lot," said this way, Ben said this way, "Oh! It really seems like you eat a lot of whatever."
+\ref Trip.026
+\tx ɛn ɛ  hɪp a   la  pɤi   jɤnni
+\mb ɛn ɛ  hɪp a   la  pɤi   jɤnni
+\ge eat 1pl herb ?   say person this.way
+\ps V   PRO N    PRT V   N      ADV
+\ft "We eat herbs," I said this way.
+\ref Trip.027
+\tx a   mɔ  iŋ      jɛ mɔ  hɯɪt   ɛ  hɯɪt   ɛ  mɔ  idʒiŋ a
+\mb a   mɔ  iŋ      jɛ mɔ  hɯɪt   ɛ  hɯɪt   ɛ  mɔ  idʒiŋ a
+\ge ?   ?    v.motion 1pl ?    v.motion 1pl v.motion 1pl ?    I.Zhing ?
+\ps PRT CONJ Vmot     PRO CONJ Vmot     PRO Vmot     PRO CONJ Nprop   PRT
+\tx li̤     kakɤt ke
+\mb li̤     kakɤt ke
+\ge V.motion meet   ?
+\ps Vmot     V      PRT
+\ft Then we went, we arrived, when we arrived IZhing came to meet us.
+\ref Trip.028
+\tx maja        kɯɪnta    ɛ  a   kɔ mok
+\mb maja        kɯɪnta    ɛ  a   kɔ mok
+\ge grandmother grandfather 1pl ?   ?   locative
+\ps N           N           PRO PRT PRT V
+\ft My grandparents were at home.
+\ref Trip.029
+\tx maja        ɛ  la  jɤtini  haipa̤ mi  ka
+\mb maja        ɛ  la  jɤtini  haipa̤ mi  ka
+\ge grandmother 1pl say this.way healthy 2sg question.marker
+\ps N           PRO V   ADV      Vst     PRO Q
+\ft My grandmother said this way, "Are you healthy?"
+\ref Trip.030
+\tx mm   la  tini     haipa̤
+\mb mm   la  tini     haipa̤
+\ge umm  say this.way healthy
+\ps FILL V   ADV      Vst
+\ft "Mm," I said this way, "I'm healthy."
+\ref Trip.031
+\tx a   mɔ  lei  iŋ      juŋ     kunɔ
+\mb a   mɔ  lei  iŋ      juŋ     kunɔ
+\ge ?   ?    conj v.motion locative umm
+\ps PRT CONJ CONJ Vmot     PREP     FILL
+\ft And then we went to...
+\ref Trip.032
+\tx sakpai    ɛ  jaŋ    som
+\mb sakpai    ɛ  jaŋ    som
+\ge afternoon 1pl not.yet eat
+\ps N         PRO ADV     V
+\ft That afternoon, we hadn't eaten yet.
+\ref Trip.033
+\tx kadʒɯ̤ ɛti tam  maja        ɛ  mɔ
+\mb kadʒɯ̤ ɛti tam  maja        ɛ  mɔ
+\ge talk      1pl  with grandmother 1pl ?
+\ps V         PRO  PREP N           PRO CONJ
+\ft We talked with my grandmother.
+\ref Trip.034
+\tx lei  hɤi
+\mb lei  hɤi
+\ge conj v.motion
+\ps CONJ Vmot
+\ft Then [we] went.
+\ref Trip.035
+\tx siaohə hɛn  ɤn hɛt     paŋ   tam  idʒiŋ ka
+\mb siaohə hɛn  ɤn hɛt     paŋ   tam  idʒiŋ ka
+\ge Ben     study 3sg language Bulang with I.Zhing ?
+\ps Nprop   V     PRO N        Nprop  PREP Nprop   PRT
+\ft Ben studied Bulang with IZhing.
+\ref Trip.036
+\tx a   mɔ  hɤi     huk   ɛ  tʃɯ
+\mb a   mɔ  hɤi     huk   ɛ  tʃɯ
+\ge ?   ?    v.motion climb 1pl chu.tree
+\ps PRT CONJ Vmot     V     PRO Nprop
+\ft Then we went to climb the "chu."
+\ref Trip.037
+\tx tʃɯ    pɤ tikʰau ɔn  hai       pi
+\mb tʃɯ    pɤ tikʰau ɔn  hai       pi
+\ge chu.tree PRT tree    that good.easy fruit
+\ps Nprop    ?   N       DEM  V         N
+\ft That one chu tree was good with fruit.
+\ref Trip.038
+\tx hak  maŋ ɤn tʰan tɛu  tɤ ɤn jaŋ    tʰan katɤm
+\mb hak  maŋ ɤn tʰan tɛu  tɤ ɤn jaŋ    tʰan katɤm
+\ge conj not  3sg too   sweet ?   3sg not.yet too   ripe
+\ps CONJ NEG  PRO ADV   Vst   PRT PRO ADV     ADV   V
+\ft It wasn't too sweet because it wasn't very ripe yet.
+\ref Trip.039
+\tx a   mɔ  lei  ɛ  hɤi     huk   ai    tikʰau ɔn  kɔm ɤn kamɯt ɯ
+\mb a   mɔ  lei  ɛ  hɤi     huk   ai    tikʰau ɔn  kɔm ɤn kamɯt ɯ
+\ge ?   ?    conj 1pl v.motion climb other tree    that very 3sg ant    ?
+\ps PRT CONJ CONJ PRO Vmot     V     ADV   N       DEM  ADV  PRO N      PRT
+\ft And then we went to climb another tree with a lot of ants.
+\ref Trip.040
+\tx lat  ti  huk   ɤn pɤnnɛ
+\mb lat  ti  huk   ɤn pɤnnɛ
+\ge then ?   climb ?   a.little
+\ps TEMP PRO V     PRT ADV
+\ft I just climbed a little.
+\ref Trip.041
+\tx kɔm kɛ  hɛ pɤnnɛ
+\mb kɔm kɛ  hɛ pɤnnɛ
+\ge very pick 1pl a.little
+\ps ADV  V    PRO ADV
+\ft I picked very little.
+\ref Trip.042
+\tx ɯt ta  pæn ɯ  nan    huk   ka
+\mb ɯt ta  pæn ɯ  nan    huk   ka
+\ge 1sg ?   be   1sg myself climb ?
+\ps PRO PRT COP  PRO PRO    V     PRT
+\ft I'm the one who climbed.
+\ref Trip.043
+\tx la  ti  lei  li̤
+\mb la  ti  lei  li̤
+\ge ?   ?   conj V.motion
+\ps PRT PRO CONJ Vmot
+\ft I climbed down.
+\ref Trip.044
+\tx hak  a   mok      ɤn kaʋaŋ la
+\mb hak  a   mok      ɤn kaʋaŋ la
+\ge conj ?   locative ?   field   tea
+\ps CONJ PRT V        PRT N       N
+\ft We were in a tea field.
+\ref Trip.045
+\tx la   ka  lɛ  ke  iŋ
+\mb la   ka  lɛ  ke  iŋ
+\ge want ?   rain ?   v.motion
+\ps V    PRT V    PRT Vmot
+\ft It was going to rain.
+\ref Trip.046
+\tx iŋ      juŋ     nja  ta̤ hɛti
+\mb iŋ      juŋ     nja  ta̤ hɛti
+\ge v.motion locative home rest 1pl
+\ps Vmot     PREP     N    V    PRO
+\ft We went home to rest.
+\ref Trip.047
+\tx a   mɔ  idʒiŋ ka         lei  ka  sɯ̤ tɛ tṳ     ɛu tɯpṳ  ha
+\mb a   mɔ  idʒiŋ ka         lei  ka  sɯ̤ tɛ tṳ     ɛu tɯpṳ  ha
+\ge ?   ?    I.Zhing 3sg.f.kids conj ?   cause 1pl v.motion ?   mushroom ?
+\ps PRT CONJ Nprop   PRO        CONJ PRT V     PRO Vmot     PRT N        PRT
+\tx juŋ     kahɤm
+\mb juŋ     kahɤm
+\ge locative forest
+\ps PREP     N
+\ft And then IZhing made us go look for mushrooms in the forest.
+\ref Trip.048
+\tx tṳ     ɛu ɛ  tikʰau aipʰatdʒiŋ hak  ɤn jam
+\mb tṳ     ɛu ɛ  tikʰau aipʰatdʒiŋ hak  ɤn jam
+\ge v.motion ?   1pl a.while Ai.Phat.Zhing conj 3sg cry
+\ps Vmot     PRT PRO ADV     Nprop         CONJ PRO V
+\ft We looked for only a while because AiPhatZhing was crying.
+\ref Trip.049
+\tx lat  tɛ puən pɤnnɛ  lei  li̤
+\mb lat  tɛ puən pɤnnɛ  lei  li̤
+\ge then 1pl have  a.little conj V.motion
+\ps TEMP PRO Vst   ADV      CONJ Vmot
+\ft We only had a little [fruit] and then we went.
+\ref Trip.050
+\tx kahɤm ɔn  ham  hɪp   ka  maŋ hai       ka  ɛu
+\mb kahɤm ɔn  ham  hɪp   ka  maŋ hai       ka  ɛu
+\ge forest that very grassy ?   not  good.easy ?   ?
+\ps N      DEM  ADV  V      PRT NEG  V         PRT PRT
+\ft That forest is very grassy, it's not easy to look for stuff.
+\ref Trip.051
+\tx lat  ɛ  lei  li̤     mɔ  lei  li̤     sahe    lat a
+\mb lat  ɛ  lei  li̤     mɔ  lei  li̤     sahe    lat a
+\ge then 1pl conj V.motion ?    conj V.motion pick.up lat ?
+\ps TEMP PRO CONJ Vmot     CONJ CONJ Vmot     V       N   PRT
+\ft And when we went back, we went back and picked up "lat."
+\ref Trip.052
+\tx kʰɤn lei  ɛn makanuŋ  ɛn jɤ makanuŋ
+\mb kʰɤn lei  ɛn makanuŋ  ɛn jɤ makanuŋ
+\ge ?      conj eat jackfruit eat ?   jackfruit
+\ps PRT    CONJ V   N         V   PRT N
+\ft And then we ate jackfruit, at jackfruit.
+\ref Trip.053
+\tx hɔən makanuŋ  ɤn hai       ka  nui  maŋ tʰan ti  tɛu
+\mb hɔən makanuŋ  ɤn hai       ka  nui  maŋ tʰan ti  tɛu
+\ge big    jackfruit 3sg good.easy ?   seed not  too   ?   sweet
+\ps Vst    N         PRO V         PRT N    NEG  ADV   PRO Vst
+\ft The jackfruit was big and good with seed and not too sweet.
+\ref Trip.054
+\tx ɔn  a   som ɛ  nja  idʒiŋ kɛ
+\mb ɔn  a   som ɛ  nja  idʒiŋ kɛ
+\ge ?    ?   eat 1pl home I.Zhing 3pl
+\ps CONJ PRT V   PRO N    Nprop   PRO
+\ft And then we ate at IZhing's house.
+\ref Trip.055
+\tx idʒiŋ ka   pɛt kɛ la          ɛ̤    ha
+\mb idʒiŋ ka   pɛt kɛ la          ɛ̤    ha
+\ge I.Zhing give kill 3pl benefactive chicken ?
+\ps Nprop   V    V    PRO POST        N       PRT
+\ft IZhing killed a chicken for us.
+\ref Trip.056
+\tx a   mɔ  lei  kɤ̤ tɯpṳ  tinɔn
+\mb a   mɔ  lei  kɤ̤ tɯpṳ  tinɔn
+\ge ?   ?    conj boil  mushroom aforementioned.thing
+\ps PRT CONJ CONJ V     N        PRO
+\ft And then we also boiled the mushrooms.
+\ref Trip.057
+\tx hai       puən ɛ  pɤnnɛ  kɤ̤ hɛ pɤnnɛ
+\mb hai       puən ɛ  pɤnnɛ  kɤ̤ hɛ pɤnnɛ
+\ge good.easy have  1pl a.little boil  1pl a.little
+\ps V         Vst   PRO ADV      V     PRO ADV
+\ft We only had a little, so we boiled a little.
+\ref Trip.058
+\tx a   mɔ  lei  lei  tɯ̤ pʰik  a   ka  pɤt ɛ  lei  tɯ̤ pʰik
+\mb a   mɔ  lei  lei  tɯ̤ pʰik  a   ka  pɤt ɛ  lei  tɯ̤ pʰik
+\ge ?   ?    conj conj pound pepper ?   ?   ?    1pl conj pound pepper
+\ps PRT CONJ CONJ CONJ V     N      PRT PRT PRT  PRO CONJ V     N
+
+\tx a
+\mb a
+\ge ?
+\ps PRT
+\ft And then we pounded peppers, we pounded peppers.
+\ref Trip.059
+\tx a   mɔ  sak  ɛ  som ti  mɔ  lat  ɛ  ɛu ti  katan                ke
+\mb a   mɔ  sak  ɛ  som ti  mɔ  lat  ɛ  ɛu ti  katan                ke
+\ge ?   ?    full 1pl eat ?   ?    then 1pl ?   ?   visit.house.to.house ?
+\ps PRT CONJ Vst  PRO V   PRO CONJ TEMP PRO PRT PRO V                    PRT
+
+\tx ɛukatan maja        kɯɪnta
+\mb ɛukatan maja        kɯɪnta
+\ge visit    grandmother grandfather
+\ps V        N           N
+\ft And then when we were full, we went to the next house, visited my grandparents.
+\ref Trip.060
+\tx lat  ɛ  la   mei
+\mb lat  ɛ  la   mei
+\ge then 1pl want v.motion
+\ps TEMP PRO V    Vmot
+\ft We wanted to return home.
+\ref Trip.061
+\tx maŋ ɛ  puən ti  la  makanuŋ  a   tok
+\mb maŋ ɛ  puən ti  la  makanuŋ  a   tok
+\ge not  1pl have  ?   ?   jackfruit ?   ?
+\ps NEG  PRO Vst   PRO PRT N         PRT PRT
+\ft We didn't have any jackfruit.
+\ref Trip.062
+\tx maŋ kui  ku  katɯm
+\mb maŋ kui  ku  katɯm
+\ge not  have ?   ripe
+\ps NEG  V    PRT Vst
+\ft There weren't any ripe ones.
+\ref Trip.063
+\tx lei  li̤     tɛu ka  kʰa̤ mei
+\mb lei  li̤     tɛu ka  kʰa̤ mei
+\ge conj V.motion walk ?   road   v.motion
+\ps CONJ Vmot     V    PRT N      Vmot
+\ft And then we walked back home.
+\ref Trip.064
+\tx ila     la   ɤn katɔŋ ti  sɯ  ka  la   ɤn katɔŋ ti  sɯ  ka
+\mb ila     la   ɤn katɔŋ ti  sɯ  ka  la   ɤn katɔŋ ti  sɯ  ka
+\ge Rebecca want 3sg head    ?   hurt ?   want 3sg head    ?   hurt ?
+\ps Nprop   V    PRO N       PRO Vst  PRT V    PRO N       PRO Vst  PRT
+\ft Rebecca's head probably hurt, her head probably hurt.
+\ref Trip.065
+\tx tɛu ka  kʰa̤
+\mb tɛu ka  kʰa̤
+\ge walk ?   road
+\ps V    PRT N
+\ft We walked.
+\ref Trip.066
+\tx kɔi   li̤     hɛ
+\mb kɔi   li̤     hɛ
+\ge slowly V.motion 1pl
+\ps ADV    Vmot     PRO
+\ft We went slowly.
+\ref Trip.067
+\tx a   mɔ  kunɔ dʒum siaohə sɯ  ka
+\mb a   mɔ  kunɔ dʒum siaohə sɯ  ka
+\ge ?   ?    umm   foot  Ben     hurt ?
+\ps PRT CONJ FILL  N     Nprop   Vst  PRT
+\ft And then, Ben's foot was hurt.
+\ref Trip.068
+\tx kʰɯt ka  ti  ta   kʰɛp a   katak
+\mb kʰɯt ka  ti  ta   kʰɛp a   katak
+\ge rub    ?   ?   by   shoe   ?   sore
+\ps V      PRT PRO PREP N      PRT N
+\ft It was rubbed by his shoe, a sore.
+\ref Trip.069
+\tx a   mɔ  hɯɪt   ɛ  juŋ     kʰa̤ hɔən
+\mb a   mɔ  hɯɪt   ɛ  juŋ     kʰa̤ hɔən
+\ge ?   ?    v.motion 1pl locative road   big
+\ps PRT CONJ Vmot     PRO PREP     N      Vst
+\ft Then we arrived at the big road.
+\ref Trip.070
+\tx hɯɪt   ɛ  juŋ     kʰa̤ hɔən mɔ  daniɛn da   nɛ la          dianhua
+\mb hɯɪt   ɛ  juŋ     kʰa̤ hɔən mɔ  daniɛn da   nɛ la          dianhua
+\ge v.motion 1pl locative road   big    ?    Danny   give 1pl benefactive telephone
+\ps Vmot     PRO PREP     N      Vst    CONJ Nprop   V    PRO POST        N
+
+\tx e
+\mb e
+\ge ah!
+\ps EXCL
+\tx iumpan ka   da   ɡei la          dianhua
+\mb iumpan ka   da   ɡei la          dianhua
+\ge Jade   give give to   benefactive telephone
+\ps Nprop  V    V    PREP POST        N
+
+\ft When we got to the big road, Danny called us - no, Jade called us.
+\ref Trip.071
+\tx lat  daniɛn ɤn tṳ     kakɯt ɛ
+\mb lat  daniɛn ɤn tṳ     kakɯt ɛ
+\ge then Danny   3sg v.motion meet   1pl
+\ps TEMP Nprop   PRO Vmot     V      PRO
+\ft Danny came to meet us.
+\ref Trip.072
+\tx hɯɪt   a   juŋ     dʒap    na    takiŋ  ka  ɯt pɤt ɯ  tɯpʰaknaŋ
+\mb hɯɪt   a   juŋ     dʒap    na    takiŋ  ka  ɯt pɤt ɯ  tɯpʰaknaŋ
+\ge v.motion ?   locative be.there field Ta.King ?   1sg pick 1sg tuphaknang
+\ps Vmot     PRT PREP     Vst      N     Nprop   PRT PRO V    PRO N
+\ft We came to TaKing's field, where I picked "tuphaknang."
+\ref Trip.073
+\tx ɔn  a   hɯɪt   ɛ  kakɯt ɛti kɔ pɔk hɔət a   li̤
+\mb ɔn  a   hɯɪt   ɛ  kakɯt ɛti kɔ pɔk hɔət a   li̤
+\ge ?    ?   v.motion 1pl meet   1pl  ?   ride car    ?   V.motion
+\ps CONJ PRT Vmot     PRO V      PRO  PRT V    N      PRT Vmot
+\ft Then we met, we rode the car back.
+\ref Trip.074
+\tx siaohə kɤ pɔk ɤn juŋ     katʰɔk  ɛti pɔk a   kʰa     katɔŋ
+\mb siaohə kɤ pɔk ɤn juŋ     katʰɔk  ɛti pɔk a   kʰa     katɔŋ
+\ge Ben     ?   ride ?   locative truck.bed 1pl  ride ?   locative head
+\ps Nprop   V   V    PRT PREP     N         PRO  V    PRT Vst      N
+\ft Ben rode in the truck bed, we rode in the cab.
+\ref Trip.075
+\tx la  na  hɔən
+\mb la  na  hɔən
+\ge say ?   hot
+\ps V   PRT Vst
+\ft He said it was hot.
+\ref Trip.076
+\tx lat  ɛ  a   mɔ  hɯɪt   juŋ     nja  mɔ  sakpai    nɤ ɛ  dʒɯ dʒa
+\mb lat  ɛ  a   mɔ  hɯɪt   juŋ     nja  mɔ  sakpai    nɤ ɛ  dʒɯ dʒa
+\ge then 1pl ?   ?    v.motion locative home ?    afternoon ?   1pl also  cook
+\ps TEMP PRO PRT CONJ Vmot     PREP     N    CONJ N         PRT PRO ADV   V
+\ft Then we, when we arrived home, ini the afternoon, we also cooked.
+\ref Trip.077
+\tx ɛ  dʒɯ dʒa som  nja  ɛ  a   mɔ
+\mb ɛ  dʒɯ dʒa som  nja  ɛ  a   mɔ
+\ge 1pl also  cook rice home 1pl ?   ?
+\ps PRO ADV   V    N    N    PRO PRT CONJ
+\ft We also cooked at my home.
+\ref Trip.078
+\tx a   mɔ  lei  tapṳ tapṳ a   mɔ  ta̤ ɛ
+\mb a   mɔ  lei  tapṳ tapṳ a   mɔ  ta̤ ɛ
+\ge ?   ?    conj night  night  ?   ?    rest 1pl
+\ps PRT CONJ CONJ N      N      PRT CONJ V    PRO
+\ft And then, at night, at night, we rested.
+\ref Trip.079
+\tx ɛ  dʒɯ lei  ta̤ ti  nja  ɛ
+\mb ɛ  dʒɯ lei  ta̤ ti  nja  ɛ
+\ge 1pl also  conj rest ?   home 1pl
+\ps PRO ADV   CONJ V    PRO N    PRO
+\ft Then we also rested at my home.
+\ref Trip.080
+\tx kasa     ka  a   mɔ  lat  ɛ  ila     la   ɤn mei
+\mb kasa     ka  a   mɔ  lat  ɛ  ila     la   ɤn mei
+\ge next.day ?   ?   ?    then 1pl Rebecca want 3sg v.motion
+\ps ADV      PRT PRT CONJ TEMP PRO Nprop   V    PRO Vmot
+\ft The next day, and, then, Rebecca wanted to return home.
+\ref Trip.081
+\tx a   mɔ  tui  ɤn pɔk ketʃə
+\mb a   mɔ  tui  ɤn pɔk ketʃə
+\ge ?   ?    take 3sg ride bus
+\ps PRT CONJ V    PRO V    N
+\ft Then I took her to ride the bus.
+\ref Trip.082
+\tx pɤi   a   kanjɛt ka
+\mb pɤi   a   kanjɛt ka
+\ge person ?   crowded ?
+\ps N      PRT Vst     PRT
+\ft The people were crowded.
+\ref Trip.083
+\tx la  ɤn ima   ka         kadʒɯ̤ ti  tam  ti  ka
+\mb la  ɤn ima   ka         kadʒɯ̤ ti  tam  ti  ka
+\ge say 3sg I.Ma  3sg.f.kids talk      ?   with ?   ?
+\ps V   PRO Nprop PRO        V         PRO PREP PRO PRT
+\ft She said IMa talked to her.
+\ref Trip.084
+\tx kadʒɯ̤ kati tam  mi  juŋ     hɔət
+\mb kadʒɯ̤ kati tam  mi  juŋ     hɔət
+\ge talk      3du  with 2sg locative car
+\ps V         PRO  PREP PRO PREP     N
+\ft She talked to you on the bus.
+\ref Trip.085
+\tx sɔm   pɤi   ɤn hɤi     kɔi       danʃiŋ
+\mb sɔm   pɤi   ɤn hɤi     kɔi       danʃiŋ
+\ge afraid person 3sg v.motion by.oneself worried
+\ps Vst    N      PRO Vmot     ADV?       Vst
+\ft I was afraid and worried for her going by herself.
+\ref Trip.086
+\tx lei  ɤn la  ti  kui  pu     tam  ima   ka
+\mb lei  ɤn la  ti  kui  pu     tam  ima   ka
+\ge conj 3sg say ?   have friend with I.Ma  ?
+\ps CONJ PRO V   PRO V    N      PREP Nprop PRT
+\ft She said she made friends with IMa.
+\ref Trip.087
+\tx ima   ka         hɤi     kata̤ iŋ      ka         jɤt ka         kadʒɯ̤ ɛ  kaɳɛt
+\mb ima   ka         hɤi     kata̤ iŋ      ka         jɤt ka         kadʒɯ̤ ɛ  kaɳɛt
+\ge I.Ma  3sg.f.kids v.motion go     v.motion 3sg.f.kids tell 3sg.f.kids talk      1pl hear
+\ps Nprop PRO        Vmot     V      Vmot     PRO        V    PRO        V         PRO V
+\ft IMa went there and back, she returned and told this to us.
+\ref Trip.088
+\tx a   mɔ  a   mɔ  kasa     a   mɔ  kunɔ siaohə lat  ɤn hɤi     mɛ
+\mb a   mɔ  a   mɔ  kasa     a   mɔ  kunɔ siaohə lat  ɤn hɤi     mɛ
+\ge ?   ?    ?   ?    next.day ?   ?    umm   Ben     then 3sg v.motion fix
+\ps PRT CONJ PRT CONJ ADV      PRT CONJ FILL  Nprop   TEMP PRO Vmot     V
+\ft And then, then, the next day, then, Ben went to fix - 
+\ref Trip.089
+\tx hɤi     som ɛ  taɳup  ɔn  a   hɤi     som ɛ  juŋ     nja  iumpan
+\mb hɤi     som ɛ  taɳup  ɔn  a   hɤi     som ɛ  juŋ     nja  iumpan
+\ge v.motion eat 1pl morning that ?   v.motion eat 1pl locative home Jade
+\ps Vmot     V   PRO N       DEM  PRT Vmot     V   PRO PREP     N    Nprop
+
+\tx kɛ
+\mb kɛ
+\ge 3pl
+\ps PRO
+\ft We went to eat, that morning, we went to eat at Jade's house.
+\ref Trip.090
+\tx iumpan kɛ dʒɯ pɛt ɛ  la          ɛ̤    ha
+\mb iumpan kɛ dʒɯ pɛt ɛ  la          ɛ̤    ha
+\ge Jade   3pl also  kill 1pl benefactive chicken ?
+\ps Nprop  PRO ADV   V    PRO POST        N       PRT
+\ft Jade also killed a chicken for us.
+\ref Trip.091
+\tx kat        pam  ka         katɔŋ pam  ɯ  dʒum ka
+\mb kat        pam  ka         katɔŋ pam  ɯ  dʒum ka
+\ge 3sg.f.kids chew 3sg.f.kids head    chew 1sg foot  ?
+\ps PRO        V    PRO        N       V    PRO N     PRT
+\ft She chewed on the head, I chewed on the feet.
+\ref Trip.092
+\tx ila     maŋ lat  puən som tam  ɛ  ta  hak  ɤn lat  li̤
+\mb ila     maŋ lat  puən som tam  ɛ  ta  hak  ɤn lat  li̤
+\ge Rebecca not  then have  eat with 1pl ?   conj 3sg then V.motion
+\ps Nprop   NEG  TEMP Vst   V   PREP PRO PRT CONJ PRO TEMP Vmot
+
+\tx tsiŋhoŋ o
+\mb tsiŋhoŋ o
+\ge Jinghong  first
+\ps Nprop     ADV
+\ft Rebecca didn't eat with us because she went back to Jinghong first.
+\ref Trip.093
+\tx a   mɔ  kunɔ sak  ɛ  som ti  mɔ  sak  ɛ  som ti  mɔ  siaohə
+\mb a   mɔ  kunɔ sak  ɛ  som ti  mɔ  sak  ɛ  som ti  mɔ  siaohə
+\ge ?   ?    umm   full 1pl eat ?   ?    full 1pl eat ?   ?    Ben
+\ps PRT CONJ FILL  Vst  PRO V   PRO CONJ Vst  PRO V   PRO CONJ Nprop
+
+\tx mɛ ɤn pɤt ɤn siaohə mɛ ɤn sanlutʃə ka  mɛ ɤn sanlutʃə
+\mb mɛ ɤn pɤt ɤn siaohə mɛ ɤn sanlutʃə ka  mɛ ɤn sanlutʃə
+\ge fix 3sg ?    3sg Ben     fix 3sg cart       ?   fix 3sg cart
+\ps V   PRO PRT  PRO Nprop   V   PRO N          PRT V   PRO N
+\ft Then, when we were full, when we were full, Ben fixed, ??, Ben fixed a cart, he fixed a cart.
+\ref Trip.094
+\tx a   mɔ  daniɛn atti hɤi     a   tam  ma     ɛ  ka         juŋ     kaʋaŋ
+\mb a   mɔ  daniɛn atti hɤi     a   tam  ma     ɛ  ka         juŋ     kaʋaŋ
+\ge ?   ?    Danny   1du  v.motion ?   with mother 1pl 3sg.f.kids locative field
+\ps PRT CONJ Nprop   PRO  Vmot     PRT PREP N      PRO PRO        PREP     N
+
+\tx la
+\mb la
+\ge tea
+\ps N
+\ft Then Danny/we went with my mom to the tea field.
+\ref Trip.095
+\tx dʒo  pɤi   ɤn huk   tɛnna
+\mb dʒo  pɤi   ɤn huk   tɛnna
+\ge bring person 3sg climb rice.field.paths
+\ps V     N      PRO V     N
+\ft I brought him up the rice field paths.
+\ref Trip.096
+\tx kanjɤ ka
+\mb kanjɤ ka
+\ge muddy  ?
+\ps Vst    PRT
+\ft It was muddy.
+\ref Trip.097
+\tx kʰa̤ ka  lɯ kʰa̤ ka  tɯ
+\mb kʰa̤ ka  lɯ kʰa̤ ka  tɯ
+\ge road   ?   bad road   ?   bad
+\ps N      PRT Vst N      PRT V
+\ft The road was bad, the road was bad..
+\ref Trip.098
+\tx a   mɔ  kunɔ huk   a   tam  ma     ɛ  ti  titikʰau
+\mb a   mɔ  kunɔ huk   a   tam  ma     ɛ  ti  titikʰau
+\ge ?   ?    umm   climb ?   with mother 1pl ?   a.while
+\ps PRT CONJ FILL  V     PRT PREP N      PRO PRO ADV
+\ft And then we went up with my mom for a while.
+\ref Trip.099
+\tx maŋ ɤn dʒaŋ pɤt a
+\mb maŋ ɤn dʒaŋ pɤt a
+\ge not  3sg can    pick ?
+\ps NEG  PRO V      V    PRT
+\ft He can't pick tea.
+\ref Trip.100
+\tx ma     ɛ  ma     ɛ  sɯ̤ pɤi   ma     ɛ  ka         iŋ      sompai
+\mb ma     ɛ  ma     ɛ  sɯ̤ pɤi   ma     ɛ  ka         iŋ      sompai
+\ge mother 1pl mother 1pl tell  person mother 1pl 3sg.f.kids v.motion eat.lunch
+\ps N      PRO N      PRO V     N      N      PRO PRO        Vmot     V
+\ft My mom, my mom, I told my mom to come eat lunch.
+\ref Trip.101
+\tx maŋ ka         ɤ    tɤ
+\mb maŋ ka         ɤ    tɤ
+\ge not  3sg.f.kids agree ?
+\ps NEG  PRO        V     PRT
+\ft She didn't agree.
+\ref Trip.102
+\tx ma     ɛ  iɳam  daniɛn ɛti ta  iŋ      ɛ  kɔi
+\mb ma     ɛ  iɳam  daniɛn ɛti ta  iŋ      ɛ  kɔi
+\ge mother 1pl I.Gnam Danny   1pl  ?   v.motion 1pl by.oneself
+\ps N      PRO Nprop  Nprop   PRO  PRT Vmot     PRO ADV?
+\ft My mom - IGnam, Danny, we went back by ourselves.
+\ref Trip.103
+\tx a   mɔ  sakpai    ka  lei  som nja  iiŋpʰat kɛ
+\mb a   mɔ  sakpai    ka  lei  som nja  iiŋpʰat kɛ
+\ge ?   ?    afternoon ?   conj eat home Julie     3pl
+\ps PRT CONJ N         PRT CONJ V   N    Nprop     PRO
+\ft And then, in the afternoon we ate at Julie's house.
+\ref Trip.104
+\tx ka         dʒɯ lei  pɛt ɛ  la          ɛ̤    ha
+\mb ka         dʒɯ lei  pɛt ɛ  la          ɛ̤    ha
+\ge 3sg.f.kids also  conj kill 1pl benefactive chicken ?
+\ps PRO        ADV   CONJ V    PRO POST        N       PRT
+\ft She also killed a chicken for us.
+\ref Trip.105
+\tx tapṳ kajɤnɔ        pɛt kɛ la          ɛ̤    ha
+\mb tapṳ kajɤnɔ        pɛt kɛ la          ɛ̤    ha
+\ge night  about.like.that kill 3pl benefactive chicken ?
+\ps N      ADV             V    PRO POST        N       PRT
+\ft That night was about like that, they killed a chicken.
+\ref Trip.106
+\tx kasa     kajɤni         hak  ikɔŋ ɤn hɔ̤
+\mb kasa     kajɤni         hak  ikɔŋ ɤn hɔ̤
+\ge next.day about.like.this conj I.Kong 3sg sick
+\ps ADV      ADV             CONJ Nprop  PRO V
+\ft The next day was about like this, IKong was sick.
+\ref Trip.107
+\tx lat  ɛ  koŋkaŋ ti  mei      koŋkaŋ ɛti mei
+\mb lat  ɛ  koŋkaŋ ti  mei      koŋkaŋ ɛti mei
+\ge then 1pl busy     ?   v.motion busy     1pl  v.motion
+\ps TEMP PRO V        PRO Vmot     V        PRO  Vmot
+\ft We were busy returning, we were busy returning.
+\ref Trip.108
+\tx maŋ ɛ  lat  puən kana̤
+\mb maŋ ɛ  lat  puən kana̤
+\ge not  1pl then have  what
+\ps NEG  PRO TEMP Vst   N
+\ft We didn't have anything.
+\ref Trip.109
+\tx puən pɤi   ti  sɤ     ka  la   la  pɤnnɛ
+\mb puən pɤi   ti  sɤ     ka  la   la  pɤnnɛ
+\ge have  person ?   pack.up 3du want tea a.little
+\ps Vst   N      PRO V       PRO V    N   ADV
+\ft I only had time to pack up a little tea for them.

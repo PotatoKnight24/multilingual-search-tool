@@ -1,0 +1,900 @@
+\_sh v3.0  400  Text
+
+\id Brothers
+\ref Brothers.001
+\tx lɯŋma kui  ka        kuti ɔŋ    lai
+\mb lɯŋma kui  ka        kuti ɔŋ    lai
+\ge before  have dummy.sub one  brother two
+\ps ADV     V    MKR       NUM  N       NUM
+
+\ft Once before there were two brothers.
+\ref Brothers.002
+\tx jɤ pɤi   ka  muh  ailanam aihonam kah
+\mb jɤ pɤi   ka  muh  ailanam aihonam kah
+\ge do  person 3du name Ailanam Aihonam emphasis.marker
+\ps V   N      PRO V    Nprop   Nprop   PRT
+
+\ft People called them Ailanam and Aihonam.
+\ref Brothers.003
+\tx pɤi   kɔm pɤi   ti        ŋan  ta   ka
+\mb pɤi   kɔm pɤi   ti        ŋan  ta   ka
+\ge person very person main.part bully to   3du
+\ps N      ADV  N      MKR       V     PREP PRO
+
+\ft People really bullied the two of them.
+\ref Brothers.004
+\tx haipaʔsi ka  kɔm ti
+\mb haipaʔsi ka  kɔm ti
+\ge pathetic  3du very main.part
+\ps V         CLI ADV  MKR
+
+\ft They were very pathetic!
+\ref Brothers.005
+\tx paijacɔ     mɯɪŋ pɤi   kah             mɔŋ ka  tok  pʰan
+\mb paijacɔ     mɯɪŋ pɤi   kah             mɔŋ ka  tok  pʰan
+\ge village.head town    person emphasis.marker feel  3du poor ***
+\ps N            N       N      PRT             V     PRO V    ***
+
+\ft The village head person really felt they were poor.
+\ref Brothers.006
+\tx un  jɤ    ka  pɛn kana
+\mb un  jɤ    ka  pɛn kana
+\ge not regard 3du be   anything
+\ps NEG V      CLI COP  INDEF
+
+\ft They were not regarded to be anything.
+\ref Brothers.007
+\tx lat        ʔɤn ti        la  nɔ  ailanam ɯ   pukɔ  mi  mɔŋ jaŋ       ku
+\mb lat        ʔɤn ti        la  nɔ  ailanam ɯ   pukɔ  mi  mɔŋ jaŋ       ku
+\ge after that 3sg   main.part say that Ailanam hey  friend 2sg feel  be.same.as nominalizer
+\ps CONJ       PRO   MKR       V   DEM  Nprop   EXCL N      PRO V     V          PRT
+
+\ft After that he said this - Ailanam, "Hey, friend, are you feeling the
+same as what I am saying?"
+\ref Brothers.008
+\tx pɤi   kʰai  cat pɤi   ɛɔ    ŋan  ta   ʔa pʰɛo
+\mb pɤi   kʰai  cat pɤi   ɛɔ    ŋan  ta   ʔa pʰɛo
+\ge person really *** person despise bully to   1du extremely
+\ps N      ADV    *** N      V       V     PREP PRO ADV
+
+\ft "People really despise and bully us extremely [and never stop]."
+\ref Brothers.009
+\tx ka   a   hɤi ɛɔ     ti        patimat parasi
+\mb ka   a   hɤi ɛɔ     ti        patimat parasi
+\ge give 1du go   look.for main.part serve   Parasi
+\ps V    CLI V    V        MKR       V       Nprop
+
+\ft "Let's go look for and serve Parasi."
+\ref Brothers.010
+\tx ka   a   hɤi hamhɛn ti        lat watkɔŋ
+\mb ka   a   hɤi hamhɛn ti        lat watkɔŋ
+\ge give 1du go   study   main.part IRR special.knowledge
+\ps V    CLI V    V       MKR       AUX N
+
+\ft "Let's go study the special knowledge."
+\ref Brothers.011
+\tx jɔŋ   ʔa kɤt ti        pi     tok  pi     pʰan pi     haipaʔsi ti        ɛn  na
+\mb jɔŋ   ʔa kɤt ti        pi     tok  pi     pʰan pi     haipaʔsi ti        ɛn  na
+\ge perhaps 1du all  main.part forget poor forget ***   forget pathetic  main.part this ***
+\ps ADV     PRO ADV  MKR       V      V    V      ***   V      V         MKR       DEM  PRT
+
+\ft "Perhaps we will forget [how] poor, forget ***, forget [how]
+pathetic this is."
+\ref Brothers.012
+\tx pun ti        ɛɔ     loklɪŋ kon   ɔŋ     ti        kɛ jaŋ       pɤi
+\mb pun ti        ɛɔ     loklɪŋ kon   ɔŋ     ti        kɛ jaŋ       pɤi
+\ge can main.part look.for raise    child children main.part 3pl be.same.as person
+\ps MOD MKR       V        V        N     N        MKR       PRO V          N
+
+\ft "[We] can look for and raise our children [so] they are like [other]
+people."
+\ref Brothers.013
+\tx aihonam la  kala kujo
+\mb aihonam la  kala kujo
+\ge Aihonam say no   matter
+\ps Nprop   V   NEG  N
+
+\ft Aihonam said, "No problem."
+\ref Brothers.014
+\tx iŋ     la  ta   kon   kamɯɪn ʔɯ kɛ
+\mb iŋ     la  ta   kon   kamɯɪn ʔɯ kɛ
+\ge go.back say to   child wife     1sg  3pl
+\ps V       V   PREP N     N        PRO  CLI
+
+\ft "[I will] return and speak to my children and wife."
+\ref Brothers.015
+\tx ɔn  mɔ  lat        iŋ     ma
+\mb ɔn  mɔ  lat        iŋ     ma
+\ge then then after that go.back ***
+\ps CONJ CONJ CONJ       V       PRT
+
+\ft Then after that [he] returned.
+\ref Brothers.016
+\tx aihonam ʔɤn kɔ  lat        la  nɔ  ə   kasa     naŋ   ʔɯ sɛŋ          ʔɯ ka  pa  kuh    cɛao kɯ   ʔɯ la          som  la        tɯ
+\mb aihonam ʔɤn kɔ  lat        la  nɔ  ə   kasa     naŋ   ʔɯ sɛŋ          ʔɯ ka  pa  kuh    cɛao kɯ   ʔɯ la          som  la        tɯ
+\ge Aihonam 3sg   then after that say that hey  next.day person 1sg  heavenly.being 1sg  *** 2du get.up early steam 1sg  obl.arg.mkr rice 2.obj.mkr vegetable
+\ps Nprop   PRO   CONJ CONJ       V   DEM  EXCL ADV      N      PRO  N              PRO  MKR PRO V      ADV   V     PRO  PREP        N    PRT       N
+
+\ft Aihonam, he then after that said that, "Hey, tomorrow my person,
+my angel, you get up early and steam for me rice and vegetables."
+\ref Brothers.017
+\tx pa  taŋ      haŋhɛn ʔɯ
+\mb pa  taŋ      haŋhɛn ʔɯ
+\ge 2du hortative prepare  1sg
+\ps PRO MKR       V        PRO
+
+\ft "You prepare me."
+\ref Brothers.018
+\tx la  ɯ  nɔ  ta   pukɔ  ti        kasa     na       kɯna            ruŋ ŋai sai  cɛŋ  ka   a   ɛɔ     ti        hamhɛn ti        lat         watkɔŋ
+\mb la  ɯ  nɔ  ta   pukɔ  ti        kasa     na       kɯna            ruŋ ŋai sai  cɛŋ  ka   a   ɛɔ     ti        hamhɛn ti        lat         watkɔŋ
+\ge say 1sg that to   friend main.part next.day topiclzr at.the.time.when ***  sun  rise bright give 1du look.for main.part study   main.part be.about.to special.knowledge
+\ps V   CLI DEM  PREP N      MKR       ADV      PRT      ADV              ***  N    V    Vst    V    CLI V        MKR       V       MKR       AUX         N
+
+\ft "I said that to [my] friend, 'Tomorrow when the sun rises let's go
+look for and be about to study the special knowledge.'"
+\ref Brothers.019
+\tx kʰai  cat pɤi   ti        parat   nɛ ʔa kʰai  cat pɤi   ti        ŋan  ta   ʔa
+\mb kʰai  cat pɤi   ti        parat   nɛ ʔa kʰai  cat pɤi   ti        ŋan  ta   ʔa
+\ge really *** person main.part despise *** 1du really *** person main.part bully to   1du
+\ps ADV    *** N      MKR       V       PRT PRO ADV    *** N      MKR       V     PREP PRO
+
+\ft '"*** people really despise us *** people bully us.'"
+\ref Brothers.020
+\tx ʔa pun      ti        cɪm ku          cɯ  ku          joŋ cɪm pun ti        lat         watkɔŋ
+\mb ʔa pun      ti        cɪm ku          cɯ  ku          joŋ cɪm pun ti        lat         watkɔŋ
+\ge 1du attained main.part get  nominalizer know nominalizer know get  can main.part be.about.to special.knowledge
+\ps PRO ASP      MKR       V    PRT         V    PRT         V    V    MOD MKR       AUX         N
+
+\ft "'We will be about to get knowledge and ability and can get the
+special knowledge.'"
+\ref Brothers.021
+\tx kasa     jɔŋ   ʔa kɤt pi     tok  pi     pʰan ti        pi     haipaʔsi ti        la  ʔɤn ti        la  nɔ
+\mb kasa     jɔŋ   ʔa kɤt pi     tok  pi     pʰan ti        pi     haipaʔsi ti        la  ʔɤn ti        la  nɔ
+\ge next.day perhaps 1du all  forget poor forget ***   main.part forget pathetic  main.part say 3sg   main.part say that
+\ps ADV      ADV     PRO ADV  V      V    V      ***   MKR       V      V         MKR       V   PRO   MKR       V   PRO
+
+\ft "'Afterward perphas we will be able to then forget [how] poor,
+forget ***, forget [how] pathetic [things are]'" said he, said this.
+\ref Brothers.022
+\tx kamɯɪn aihonam non       ka  kah
+\mb kamɯɪn aihonam non       ka  kah
+\ge wife     Aihonam just.then 3du emphasis.marker
+\ps N        Nprop   ADV       PRO PRT
+
+\tx hak     ka  pɤi   kʰai  cat ciaŋ patimat kɔm
+\mb hak     ka  pɤi   kʰai  cat ciaŋ patimat kɔm
+\ge because 3du person really *** able  serve   very
+\ps CONJ    PRO N      ADV    *** MOD   V       ADV
+
+\tx ka  la  nɔ  ɤ    ɤ    ɤ    ciao ʔɯ cai ʔɯ
+\mb ka  la  nɔ  ɤ    ɤ    ɤ    ciao ʔɯ cai ʔɯ
+\ge 3du say that agree agree agree lord 1sg  man 1sg
+\ps PRO V   DEM  V     V     V     N    PRO  N   PRO
+
+\tx kala kujo
+\mb kala kujo
+\ge no   matter
+\ps NEG  N
+
+\ft Aihonam's wife she just now, because she *** [was] a person
+[who was] very able to serve, she spoke that, "Okay, okay, okay,
+my lord, my man, no problem."
+\ref Brothers.023
+\tx seiŋ ʔɯ la  ka  nɔ
+\mb seiŋ ʔɯ la  ka  nɔ
+\ge happy 1sg  say 3du that
+\ps V     PRO  V   CLI DEM
+
+\ft "I'm happy," she said that.
+\ref Brothers.024
+\tx kasa     pɤi   kɔm kɔŋ kuh    kɯ   ti        som  tɯ       kuh    haŋhɛn ʔɤn sɤt hɯi na         hɯ  hɯk                aihonam nɔn nɯn kah
+\mb kasa     pɤi   kɔm kɔŋ kuh    kɯ   ti        som  tɯ       kuh    haŋhɛn ʔɤn sɤt hɯi na         hɯ  hɯk                aihonam nɔn nɯn kah
+\ge next.day person then then  get.up steam main.part rice vegetable get.up prepare  3sg   take bag  possession give fasten.around.waist Aihonam that one  emphasis.marker
+\ps ADV      N      CONJ CONJ  V      V     MKR       N    N         V      V        PRO   V    N    PRT        V    V                   Nprop   DEM  DEM  PRT
+
+\ft Next day then someone [his wife] got up, steamed rice and
+vegetables, got up and prepared him, took his bag and gave and
+fastened [it] around that one Aihonam's waist.
+\ref Brothers.025
+\tx kɔm ʔɤn la  nɔ  ta   kamɯɪn ti        kasa     kuh    cɛao lɤ    la  ɤn nɔ
+\mb kɔm ʔɤn la  nɔ  ta   kamɯɪn ti        kasa     kuh    cɛao lɤ    la  ɤn nɔ
+\ge then 3sg   say that to   wife     main.part next.day get.up early polite say 3sg that
+\ps CONJ PRO   V   DEM  PREP N        MKR       ADV      V      ADV   PRT    V   CLI DEM
+
+\ft Then he [Ailanam] said that to his wife, "Tomorrow, get up early
+please," he said that.
+\ref Brothers.026
+\tx ailanam la  ɤn ti        lat         ka   a   hɤi ɛɔ     ti        hamhɛn ti        lat         watkɔŋ
+\mb ailanam la  ɤn ti        lat         ka   a   hɤi ɛɔ     ti        hamhɛn ti        lat         watkɔŋ
+\ge Ailanam say 3sg main.part be.about.to give 1du go   look.for main.part study   main.part be.about.to special.knowledge
+\ps Nprop   V   CLI MKR       AUX         V    CLI V    V        MKR       V       MKR       AUX         N
+
+\ft Ailanam, he said, "We [the two brothers] are about to go and look
+for and will study the special knowledge."
+\ref Brothers.027
+\tx ka  kɔm ka  jɤ ti        ni   hɤi hɤi hɤi
+\mb ka  kɔm ka  jɤ ti        ni   hɤi hɤi hɤi
+\ge 3du then 3du do  main.part this go   go   go
+\ps PRO CONJ PRO V   MKR       DEM  V    V    V
+
+\ft She then did this, "Go! Go! Go!"
+\ref Brothers.028
+\tx pun kɛ   kana     ka  la  ka  nɔ  ka  ti        kah
+\mb pun kɛ   kana     ka  la  ka  nɔ  ka  ti        kah
+\ge get whore whatever 3du say 3du that 3du main.part emphasis.marker
+\ps V   N     INDEF    PRO V   CLI DEM  PRO MKR       PRT
+
+\ft "Get a prostitute - whatever!" she said that, she [did].
+\ref Brothers.029
+\tx hak     ka  kʰai pɛt   mɯi
+\mb hak     ka  kʰai pɛt   mɯi
+\ge however 3du very  temper bad
+\ps CONJ    PRO ADV   N      Vst
+
+\ft However she [had] a very bad temperment.
+\ref Brothers.030
+\tx hak     ka  kʰai malaŋ         mɯi
+\mb hak     ka  kʰai malaŋ         mɯi
+\ge however 3du very  character.flaw bad
+\ps CONJ    PRO ADV   N              Vst
+
+\ft However she [had] a very bad character flaw.
+\ref Brothers.031
+\tx ɔn  ka  lat ti
+\mb ɔn  ka  lat ti
+\ge that 3du *** main.part
+\ps PRO  PRO *** MKR
+
+\ft That one, she was that way.
+\ref Brothers.032
+\tx ʔɤn kɔ  un  kaɲɛt ka
+\mb ʔɤn kɔ  un  kaɲɛt ka
+\ge 3sg   then not listen  3du
+\ps PRO   CONJ NEG V       PRO
+
+\ft He then did not listen to her.
+\ref Brothers.033
+\tx ka  kɔ  lat        tɤ hɤi pɔ ni   cɤt
+\mb ka  kɔ  lat        tɤ hɤi pɔ ni   cɤt
+\ge 3du then after that *** go   way this finished
+\ps PRO CONJ CONJ       PRT V    N   DEM  V
+
+\ft They [two friends] then after that went this way - [they] were done
+[discussing with their wives].
+\ref Brothers.034
+\tx hɤi hɯɪt ka  tam  parasi
+\mb hɤi hɯɪt ka  tam  parasi
+\ge go   arrive 3du with Parasi
+\ps V    V      CLI PREP Nprop
+
+\ft They went and arrived [there] with Parasi.
+\ref Brothers.035
+\tx ʔɤn kɔ  lat        la  nɔ  wanawa ʔɯ ti        katam   ɯ  watkɔŋ          ti        pun      sɪp pai       pi   juŋ ɛn
+\mb ʔɤn kɔ  lat        la  nɔ  wanawa ʔɯ ti        katam   ɯ  watkɔŋ          ti        pun      sɪp pai       pi   juŋ ɛn
+\ge 3sg   then after that say that Wanawa 1sg  main.part worship 1sg special.knowledge main.part attained ten  more.than year at   this
+\ps PRO   CONJ CONJ       V   DEM  Nprop  PRO  MKR       V       CLI N                 MKR       ASP      NUM  QUANT     N    PREP DEM
+
+\ft He then after that said that - Wanawa [Parasi], "I [have]
+worshiped the special knowledge for more than ten years here."
+\ref Brothers.036
+\tx maŋ hɔn ti        jəŋ    ti        kui  naŋ   hɯɪt ti        hun rot       tam  ʔɯ tɤ
+\mb maŋ hɔn ti        jəŋ    ti        kui  naŋ   hɯɪt ti        hun rot       tam  ʔɯ tɤ
+\ge not  ever main.part suddenly main.part have person arrive main.part not arrive.at with 1sg  ***
+\ps NEG  ADV  MKR       ADV      MKR       V    N      V      MKR       NEG V         PREP PRO  PRT
+
+\ft "Not ever have there suddenly been people arriving or coming
+with me."
+\ref Brothers.037
+\tx pa  lat         pʰaijɔt kʰaokan  pɤ    kana  la  ɤn nɔ  ta   ka
+\mb pa  lat         pʰaijɔt kʰaokan  pɤ    kana  la  ɤn nɔ  ta   ka
+\ge 2du be.about.to declare   situation things what  say 3sg that to   3du
+\ps PRO AUX         V         N         N      INDEF V   CLI DEM  PREP PRO
+
+\ft "You two are about to declare the situation - what things [you
+want]," he said that to them.
+\ref Brothers.038
+\tx pa  kʰai jɯŋ    ti        nanti jɯŋ    ti        lɤntaolɤnma       jɯŋ    ti        hɯɪt tam  ʔɯ
+\mb pa  kʰai jɯŋ    ti        nanti jɯŋ    ti        lɤntaolɤnma       jɯŋ    ti        hɯɪt tam  ʔɯ
+\ge 2du why   suddenly main.part today suddenly main.part without.being.aware suddenly main.part arrive with 1sg
+\ps PRO ADV   ADV      MKR       ADV   ADV      MKR       ADV                 ADV      MKR       V      PREP PRO
+
+\ft "Why have you very suddenly today without [me] being aware
+suddenly arrived [here] with me?"
+\ref Brothers.039
+\tx lat        ka  la  nɔ  parasi ɔi maŋ ʔa kan       kui  kan       kana
+\mb lat        ka  la  nɔ  parasi ɔi maŋ ʔa kan       kui  kan       kana
+\ge after that 3du say that Parasi hey not  1du situation have situation whatever
+\ps CONJ       PRO V   DEM  Nprop  PRT NEG  PRO N         V    N         INDEF
+
+\ft After that they said that, "Parasi, hey, we - a situation - do not
+have any situation whatsoever."
+\ref Brothers.040
+\tx lat         ʔa hɤi patimat mi  lat         ʔa hɤi kʰɔ ti        cɪm watkɔŋ          tam  mi
+\mb lat         ʔa hɤi patimat mi  lat         ʔa hɤi kʰɔ ti        cɪm watkɔŋ          tam  mi
+\ge be.about.to 1du go   serve   2sg be.about.to 1du go   ask   main.part get  special.knowledge with 2sg
+\ps AUX         PRO V    V       PRO AUX         PRO V    V     MKR       V    N                 PREP PRO
+
+\ft "We are about to go serve you and we are about to go request to
+get the special knowledge with you."
+\ref Brothers.041
+\tx ɤ    ɤ    maŋ kan       kujo   la  ɤn nɔ
+\mb ɤ    ɤ    maŋ kan       kujo   la  ɤn nɔ
+\ge agree agree not  situation matter say 3sg that
+\ps V     V     NEG  N         N      V   CLI DEM
+
+\ft "Okay, okay, I do not have a problem," he said that.
+\ref Brothers.042
+\tx kasa     kuh    la  ɤn nɔ  kɔ  pa  lih     ɛɔ     sɤt ti        lat         sai  la  ɤn nɔ
+\mb kasa     kuh    la  ɤn nɔ  kɔ  pa  lih     ɛɔ     sɤt ti        lat         sai  la  ɤn nɔ
+\ge next.day get.up say 3sg that then 2du go.down look.for grab main.part be.about.to sand say 3sg that
+\ps ADV      V      V   CLI DEM  CONJ PRO V       V        V    MKR       AUX         N    V   CLI DEM
+
+\ft "Tomorrow get up," he said that, "Then you two are about to go
+down and look for and get sand," he said that.
+\ref Brothers.043
+\tx ka  kɔ  lih     sɤt ti        lat sai  kah
+\mb ka  kɔ  lih     sɤt ti        lat sai  kah
+\ge 3du then go.down grab main.part *** sand emphasis.marker
+\ps PRO CONJ V       V    MKR       *** N    PRT
+
+\ft They then went down and got sand.
+\ref Brothers.044
+\tx kɔ  iŋ sommɔŋsomma
+\mb kɔ  iŋ sommɔŋsomma
+\ge then go  appease
+\ps CONJ V   V
+
+\ft Then [they] went back to appease [Parasi].
+\ref Brothers.045
+\tx ʔɤn kɔ  lut      samɯŋ kakʰɤn
+\mb ʔɤn kɔ  lut      samɯŋ kakʰɤn
+\ge 3sg   then continue ***     teach
+\ps PRO   CONJ V        ***     V
+
+\ft He [Parasi] then continued to teach.
+\ref Brothers.046
+\tx ka  pɔ ni   cɤt
+\mb ka  pɔ ni   cɤt
+\ge 3du *** this finished
+\ps PRO *** DEM  V
+
+\ft They finished this [study].
+\ref Brothers.047
+\tx lat        ʔɤn ti        la  nɔ  ta   ka  lɛi  ti        ɛn  na        pa  kɔ  lɛi  ti        hɤi pun ti        hamhɛn ta   ʔɯ
+\mb lat        ʔɤn ti        la  nɔ  ta   ka  lɛi  ti        ɛn  na        pa  kɔ  lɛi  ti        hɤi pun ti        hamhɛn ta   ʔɯ
+\ge after that 3sg   main.part say that to   3du again main.part this topic.con 2du then again main.part go   can main.part study   to   1sg
+\ps CONJ       PRO   MKR       V   DEM  PREP PRO ADV   MKR       DEM  MKR       PRO CONJ ADV   MKR       V    MOD MKR       V       PREP PRO
+
+\ft After that he [Parasi] said that to them again, "In this way you then
+again can go and study with me."
+\ref Brothers.048
+\tx pun      cɛt  wa  la  ɤn nɔ
+\mb pun      cɛt  wa  la  ɤn nɔ
+\ge attained seven day say 3sg that
+\ps ASP      NUM   N   V   CLI DEM
+
+\ft "It has been seven days," he said that.
+\ref Brothers.049
+\tx kasa     na       ti        pa  kɔ  lɛi  lih     ɛɔ     ti        sɤt ti        lat         sai  la  ɤn nɔ
+\mb kasa     na       ti        pa  kɔ  lɛi  lih     ɛɔ     ti        sɤt ti        lat         sai  la  ɤn nɔ
+\ge next.day topiclzr main.part 2du then again go.down look.for main.part grab main.part be.about.to sand say 3sg that
+\ps ADV      PRT      MKR       PRO CONJ ADV   V       V        MKR       V    MKR       AUX         N    V   CLI DEM
+
+\ft "Tomorrow also you then again are about to go down and look for
+and get sand," he said that.
+\ref Brothers.050
+\tx pa  taŋ      lɛi  mei    ɛɔ     ɲa  ɛɔ     juŋ    ɛɔ     kon   ɛɔ     kamɯɪn ti
+\mb pa  taŋ      lɛi  mei    ɛɔ     ɲa  ɛɔ     juŋ    ɛɔ     kon   ɛɔ     kamɯɪn ti
+\ge 2du hortative again return look.for home look.for village look.for child look.for wife     main.part
+\ps PRO MKR       ADV   V      V        N    V        N       V        N     V        N        MKR
+
+\ft "You two again return and look for [your] house, look for [your]
+village, look for [your] children, look for your wife."
+\ref Brothers.051
+\tx kana       ʔɯ kɔ  ka   ku          cɯ  ku          joŋ ti        ta   pa  ɤc̚
+\mb kana       ʔɯ kɔ  ka   ku          cɯ  ku          joŋ ti        ta   pa  ɤc̚
+\ge everything 1sg  then give nominalizer know nominalizer know main.part to   2du complete
+\ps INDEF      PRO  CONJ V    PRT         V    PRT         V    MKR       PREP PRO V
+
+\ft "Everything - I then have given knowledge and ability to you
+completely."
+\ref Brothers.052
+\tx ʔɯ kɔ  samɯŋ kakʰɤn pa  ɤc̚    la  ɤn nɔ
+\mb ʔɯ kɔ  samɯŋ kakʰɤn pa  ɤc̚    la  ɤn nɔ
+\ge 1sg  then ***     teach    2du complete say 3sg that
+\ps PRO  CONJ ***     V        PRO V        V   CLI DEM
+
+\ft "I then *** taught you completely," he said that.
+\ref Brothers.053
+\tx ɤ    la  ka  nɔ
+\mb ɤ    la  ka  nɔ
+\ge agree say 3du that
+\ps V     V   CLI DEM
+
+\ft "Okay," the two of them said that.
+\ref Brothers.054
+\tx ɔn  a   ka  kɔ  lat        ti        kasa     lɛi  ti        kah             lih     sɤt ti        lat sai  lɛi  iŋ     sommɔŋsomma ti
+\mb ɔn  a   ka  kɔ  lat        ti        kasa     lɛi  ti        kah             lih     sɤt ti        lat sai  lɛi  iŋ     sommɔŋsomma ti
+\ge then RF  3du then after that main.part next.day again main.part emphasis.marker go.down grab main.part *** sand again go.back appease       main.part
+\ps CONJ PRT PRO CONJ CONJ       MKR       ADV      ADV   MKR       PRT             V       V    MKR       *** N    ADV   V       V             MKR
+
+\ft Then they, then after that the next day again, went down and got
+sand and again went back to appease.
+\ref Brothers.055
+\tx parasi nɔ  ʔɤn kɔ  lat        pɯn ka   la          sakupam
+\mb parasi nɔ  ʔɤn kɔ  lat        pɯn ka   la          sakupam
+\ge Parasi that 3sg   then after that blow give obl.arg.mkr leaves.of.blessing
+\ps Nprop  DEM  PRO   CONJ CONJ       V    V    PREP        N
+
+\ft That Parasi, he then after that blew [them] leaves of blessing.
+\ref Brothers.056
+\tx ʔɤn kɔ  lat        la  nɔ  ɛn  na       mok   ka       juŋ kon   kamɯɪn pa  ka       nɔ  ai
+\mb ʔɤn kɔ  lat        la  nɔ  ɛn  na       mok   ka       juŋ kon   kamɯɪn pa  ka       nɔ  ai
+\ge 3sg   then after that say that this topiclzr exist top.cont at   child wife     2du top.cont that ***
+\ps PRO   CONJ CONJ       V   DEM  DEM  PRT      V     MKR      PREP N     N        PRO MKR      DEM  PRT
+
+\ft He then after that said that, "This [blessing], it is there at that
+[place] of your children and wives."
+\ref Brothers.057
+\tx ka  ciaŋ patimat kasat pa  kɔ  mut
+\mb ka  ciaŋ patimat kasat pa  kɔ  mut
+\ge 3du able  serve   after 2du then change
+\ps PRO MOD   V       ADV   PRO CONJ V
+
+\ft "[If] they [the wives] are able to serve [following] after you, then
+[they will] change."
+\ref Brothers.058
+\tx ka  un  ciaŋ patimat raksa pa  kɔ  mok
+\mb ka  un  ciaŋ patimat raksa pa  kɔ  mok
+\ge 3du not able  serve   obey  2du then exist
+\ps PRO NEG MOD   V       V     PRO CONJ V
+
+\tx ka  juŋ pɛ ti        nɔ  ai  la  ɤn nɔ
+\mb ka  juŋ pɛ ti        nɔ  ai  la  ɤn nɔ
+\ge 3du at   2pl main.part that *** say 3sg that
+\ps CLI PREP PRO MKR       DEM  PRT V   CLI DEM
+
+\ft "[If] they cannot serve and obey you, then they will remain there
+where you all are," he said that.
+\ref Brothers.059
+\tx kana        ka   ɯ  ta   pa  ɤc̚    ai  la  ɤn ɔn
+\mb kana        ka   ɯ  ta   pa  ɤc̚    ai  la  ɤn ɔn
+\ge all.of.them give 1sg to   2du complete *** say 3sg that
+\ps INDEF       V    CLI PREP PRO V        PRT V   CLI DEM
+
+\ft "All of them - I have given [them] to you completely," he said that.
+\ref Brothers.060
+\tx ʔɤn kɔ  lat        pɯn ka   la          sakupam            nɔ  na       kah
+\mb ʔɤn kɔ  lat        pɯn ka   la          sakupam            nɔ  na       kah
+\ge 3sg   then after that blow give obl.arg.mkr leaves.of.blessing that topiclzr emphasis.marker
+\ps PRO   CONJ CONJ       V    V    PREP        N                  DEM  PRT      PRT
+
+\ft He [Parasi] then after that blew those leaves of blessing [on them].
+\ref Brothers.061
+\tx ɔn  a   mɔ  kamɯɪn aihonam nɔn pu  ka  lat        ka  ti        la  nɔ  ta   kon   ti        kasa     kon   ɔŋ     kuh    cɛao
+\mb ɔn  a   mɔ  kamɯɪn aihonam nɔn pu  ka  lat        ka  ti        la  nɔ  ta   kon   ti        kasa     kon   ɔŋ     kuh    cɛao
+\ge then RF  then wife     Aihonam that *** 3du after that 3du main.part say that to   child main.part next.day child children get.up early
+\ps CONJ PRT CONJ N        Nprop   DEM  PRT PRO CONJ       PRO MKR       V   DEM  PREP N     MKR       ADV      N     N        V      ADV
+
+\ft And then that wife of Aihonam, she after that said that  to his
+children, "Tomorrow children get up early."
+\ref Brothers.062
+\tx kuh    ɛɔ     ti        pʰih kanɛh              karum               ʔɛ pʰih kʰakʰɔŋ
+\mb kuh    ɛɔ     ti        pʰih kanɛh              karum               ʔɛ pʰih kʰakʰɔŋ
+\ge get.up look.for main.part sweep section.under.porch section.under.house 1pl  sweep pathway.between.houses
+\ps V      V        MKR       V     N                   N                   PRO  V     N
+
+\ft "Get up and look and sweep under our porch and under our house
+and sweep the walkway."
+\ref Brothers.063
+\tx kasa     mɔ  kɯɪn pɛ lat         ʔɤn hɯɪt ai
+\mb kasa     mɔ  kɯɪn pɛ lat         ʔɤn hɯɪt ai
+\ge next.day then father 2pl be.about.to 3sg   arrive ***
+\ps ADV      CONJ N      PRO AUX         PRO   V      PRT
+
+\ft "Tomorrow then your father, he is about to arrive."
+\ref Brothers.064
+\tx lat         ʔɤn pun      ʔɛ lat         pɔ           kamɯi kʰam        hɯɪt la  ka  nɔ  kah
+\mb lat         ʔɤn pun      ʔɛ lat         pɔ           kamɯi kʰam        hɯɪt la  ka  nɔ  kah
+\ge be.about.to 3sg   attained 1pl  be.about.to carry.on.back money  silver.coins arrive say 3du that emphasis.marker
+\ps AUX         PRO   ASP      PRO  AUX         V             N      N            V      V   CLI DEM  PRT
+
+\ft "He is about to have carried on his back money and silver coins
+[when] he arrives," she said that.
+\ref Brothers.065
+\tx pɛ taŋ      kɔ  ti        kakɤt kɯɪn
+\mb pɛ taŋ      kɔ  ti        kakɤt kɯɪn
+\ge 2pl hortative wait main.part meet   father
+\ps PRO MKR       V    MKR       V      N
+
+\ft "You wait and meet [your] father."
+\ref Brothers.066
+\tx kɔm pɤi   ti        kah             jɤ pɛn ku          seiŋ ku          ren
+\mb kɔm pɤi   ti        kah             jɤ pɛn ku          seiŋ ku          ren
+\ge many person main.part emphasis.marker do  be   nominalizer happy nominalizer happy
+\ps ADV  N      MKR       PRT             V   COP  PRT         V     PRT         Vst
+
+\ft Many people became happy and joyful.
+\ref Brothers.067
+\tx ma     kon   kɯɪn kon   kuh    pʰih ɲa  kʰui  ti
+\mb ma     kon   kɯɪn kon   kuh    pʰih ɲa  kʰui  ti
+\ge mother child father child get.up sweep home family main.part
+\ps N      N     N      N     V      V     N    N      MKR
+
+\ft Mother, children, and father got up and swept the house.
+\ref Brothers.068
+\tx kɔm pɤi   ti        nɔk ʔɤn hɯɪt
+\mb kɔm pɤi   ti        nɔk ʔɤn hɯɪt
+\ge many person main.part see  3sg   arrive
+\ps ADV  N      MKR       V    PRO   V
+
+\ft Many people saw him arrive.
+\ref Brothers.069
+\tx kɔm pɤi   la  nɔ  ə   kɯɪn ʔɛ hɯɪt
+\mb kɔm pɤi   la  nɔ  ə   kɯɪn ʔɛ hɯɪt
+\ge many person say that hey  father 1pl  arrive
+\ps ADV  N      V   DEM  EXCL N      PRO  V
+
+\ft Many people said that, "Hey! Our father arrived!"
+\ref Brothers.070
+\tx ʔɤn ai  lɯ    kɯɪn ʔɛ kɔi   lɤ    kɔi   lɤ
+\mb ʔɤn ai  lɯ    kɯɪn ʔɛ kɔi   lɤ    kɔi   lɤ
+\ge 3sg   *** arrive father 1pl  slowly polite slowly polite
+\ps PRO   PRT V      N      PRO  ADV    PRT    ADV    PRT
+
+\ft "He arrived! Our father! Slowly, please - slowly, please!'"
+\ref Brothers.071
+\tx kɔm pɤi   ti        tuh   kakɤt hɯi na
+\mb kɔm pɤi   ti        tuh   kakɤt hɯi na
+\ge many person main.part go.up meet   bag  ***
+\ps ADV  N      MKR       V     V      N    PRT
+
+\ft Many people went up and met [him] and [took] his bag.
+\ref Brothers.072
+\tx lih     lih     ʔɤn na
+\mb lih     lih     ʔɤn na
+\ge go.down go.down 3sg   ***
+\ps V       V       PRO   PRT
+
+\ft [They] went down, went down and kept [carrying] his [bag].
+\ref Brothers.073
+\tx pɤi   kɔ  huk   kakɤt
+\mb pɤi   kɔ  huk   kakɤt
+\ge person then go.up meet
+\ps N      CONJ V     V
+
+\ft Everyone [else] then went up and met [him].
+\ref Brothers.074
+\tx ɔn  a   cɤt     som  cɤt     ɛn ɛɔ      ti        piɛt ʔɤn
+\mb ɔn  a   cɤt     som  cɤt     ɛn ɛɔ      ti        piɛt ʔɤn
+\ge then RF  finished rice finished eat get.ready main.part rub   3sg
+\ps CONJ PRT V        N    V        V   V         MKR       V     PRO
+
+\ft Then after [they] finished rice and finished eating, she got ready to
+massage him.
+\ref Brothers.075
+\tx lat        ka  la  nɔ  ciao ʔɯ cai ʔɯ mi  lat        ti        pun ʔa la          pɤ    kana
+\mb lat        ka  la  nɔ  ciao ʔɯ cai ʔɯ mi  lat        ti        pun ʔa la          pɤ    kana
+\ge after that 3du say that lord 1sg  man 1sg  2sg after that main.part get 1du obl.arg.mkr things what
+\ps CONJ       PRO V   DEM  N    PRO  N   PRO  PRO CONJ       MKR       V   PRO PREP        N      INTG
+
+\ft After that she said that, "My lord, my man, after that what things
+did you get [for] us?"
+\ref Brothers.076
+\tx parasi lat        ti        pɯk sai      lat kʰaokan  pɤ    kana la  ka  nɔ  ta   ʔɤn
+\mb parasi lat        ti        pɯk sai      lat kʰaokan  pɤ    kana la  ka  nɔ  ta   ʔɤn
+\ge Parasi after that main.part tie  exchange *** situation things what say 3du that to   3sg
+\ps Nprop  CONJ       MKR       V    V        *** N         N      INTG V   CLI DEM  PREP PRO
+
+\ft "Parasi after that tied on [what blessings] and exchanged for what
+things?" she said that to him.
+\ref Brothers.077
+\tx lat        ʔɤn la  nɔ  ɤ    naŋ   ʔɯ sɛŋ
+\mb lat        ʔɤn la  nɔ  ɤ    naŋ   ʔɯ sɛŋ
+\ge after that 3sg   say that agree person 1sg  heavenly.being
+\ps CONJ       PRO   V   DEM  V     N      PRO  N
+
+\tx ʔɯ la  ɤn nɔ
+\mb ʔɯ la  ɤn nɔ
+\ge 1sg  say 3sg that
+\ps PRO  V   CLI DEM
+
+\ft After that he said that, "Okay, my person, my angel," he said that.
+\ref Brothers.078
+\tx parasi la  nɔ  kana     kɔm ʔɯ ti        ka   ta   pa  ɤc̚    ai  lɯ la  ɤn nɔ
+\mb parasi la  nɔ  kana     kɔm ʔɯ ti        ka   ta   pa  ɤc̚    ai  lɯ la  ɤn nɔ
+\ge Parasi say that whatever many 1sg  main.part give to   2du complete *** *** say 3sg that
+\ps Nprop  V   DEM  INDEF    ADV  PRO  MKR       V    PREP PRO V        PRT PRT V   CLI DEM
+
+\ft "Parasi said that, 'Many things I [will] give to you completely' he
+said that."
+\ref Brothers.079
+\tx ɔn  a   nanti lɛi  pa  kata        kʰa ka  mei    hɤi ti
+\mb ɔn  a   nanti lɛi  pa  kata        kʰa ka  mei    hɤi ti
+\ge then RF  today again 2du turn.around road *** return go   main.part
+\ps CONJ PRT ADV   ADV   PRO V           N    MKR V      V    MKR
+
+\ft "'Then today again you turn around [to] the road and return.'"
+\ref Brothers.080
+\tx mei    ɛɔ     kon   ɛɔ     ɔŋ     ɛɔ     kon   ɛɔ     kamɯɪn ɛɔ     ɲa  ɛɔ     kuit ti        la  ɤn nɔ
+\mb mei    ɛɔ     kon   ɛɔ     ɔŋ     ɛɔ     kon   ɛɔ     kamɯɪn ɛɔ     ɲa  ɛɔ     kuit ti        la  ɤn nɔ
+\ge return look.for child look.for children look.for child look.for wife     look.for home look.for home main.part say 3sg that
+\ps V      V        N     V        N        V        N     V        N        V        N    V        N    MKR       V   CLI DEM
+
+\ft "'Return and look for [your] children and look for [your] kids and
+look for [your] children and look for [your] wife and look for
+[your] house and look for [your] home' he said that."
+\ref Brothers.081
+\tx ɔn  a   mok   ka       juŋ kon   kamɯɪn pa  ka       nɔ  ai  la  ɤn nɔ
+\mb ɔn  a   mok   ka       juŋ kon   kamɯɪn pa  ka       nɔ  ai  la  ɤn nɔ
+\ge then RF  exist top.cont at   child wife     2du top.cont that *** say 3sg that
+\ps CONJ PRT V     MKR      PREP N     N        PRO MKR      DEM  PRT V   CLI DEM
+
+\ft "'And then exist at that [place] [with] your children and wife' he
+said that."
+\ref Brothers.082
+\tx ka  la  pɤ    kana     mɔ  ka  kɔ  pɛn pɤ    ɔn  la  ɤn nɔ
+\mb ka  la  pɤ    kana     mɔ  ka  kɔ  pɛn pɤ    ɔn  la  ɤn nɔ
+\ge 3du say things whatever then 3du then be   things that say 3sg that
+\ps PRO V   N      INDEF    CONJ PRO CONJ COP  N      DEM  V   CLI DEM
+
+\ft "'Whatever things they [your wives] speak, then those things will
+be,' he said that."
+\ref Brothers.083
+\tx ɔn  a   pa  sum  pun pɤ    kana la  ɤn nɔ  ta   ka
+\mb ɔn  a   pa  sum  pun pɤ    kana la  ɤn nɔ  ta   ka
+\ge then RF  2du want get things what say 3sg that to   3du
+\ps CONJ PRT PRO V    V   N      INTG V   CLI DEM  PREP PRO
+
+\ft "And then you want to get what things?" he said that to them.
+\ref Brothers.084
+\tx ka  lat        ka  la  nɔ  ɤ    ciao ʔɯ cai ʔɯ sɤt a   lat         som  a   ɔ
+\mb ka  lat        ka  la  nɔ  ɤ    ciao ʔɯ cai ʔɯ sɤt a   lat         som  a   ɔ
+\ge 3du after that 3du say that agree lord 1sg  man 1sg  take 1du be.about.to rice 1du first
+\ps PRO CONJ       PRO V   DEM  V     N    PRO  N   PRO  V    CLI AUX         N    *** ADV
+
+\ft They after that said that, "Okay, my lord, my man, we are about to
+take rice first."
+\ref Brothers.085
+\tx sɤt a   lat         som
+\mb sɤt a   lat         som
+\ge take 1du be.about.to rice
+\ps V    CLI AUX         N
+
+\ft "We are about to take rice."
+\ref Brothers.086
+\tx sɤt a   lat         kih
+\mb sɤt a   lat         kih
+\ge take 1du be.about.to salt
+\ps V    CLI AUX         N
+
+\ft "We are about to take salt."
+\ref Brothers.087
+\tx ɔn  mɔ  sɤt a   lat         pɔ           kamɯi kʰam
+\mb ɔn  mɔ  sɤt a   lat         pɔ           kamɯi kʰam
+\ge then then take 1du be.about.to carry.on.back money  silver.coins
+\ps CONJ CONJ V    CLI AUX         V             N      N
+
+\ft "And then we are about to take and carry on our backs money
+and silver coins."
+\ref Brothers.088
+\tx ɔn  a   lut      pɤ    ti        kah             cɔ        la  ka  jɤ ti        hɯɪt pɤ    ti        tatʰeit tatʰeit
+\mb ɔn  a   lut      pɤ    ti        kah             cɔ        la  ka  jɤ ti        hɯɪt pɤ    ti        tatʰeit tatʰeit
+\ge then RF  suddenly things main.part emphasis.marker as.soon.as say 3du do  main.part arrive things main.part boom     boom
+\ps CONJ PRT ADV      N      MKR       PRT             ADV        V   CLI V   MKR       V      N      MKR       ONO      ONO
+
+\ft And then suddenly the things - as soon as they spoke this - the
+things arrived - boom, boom!
+\ref Brothers.089
+\tx ti        mok   juŋ ɲa  juŋ kuit ka  nɔ  kah
+\mb ti        mok   juŋ ɲa  juŋ kuit ka  nɔ  kah
+\ge main.part exist at   home at   home 3du that emphasis.marker
+\ps MKR       V     PREP N    PREP N    PRO DEM  PRT
+
+\ft There at that place were [Aihonan and his wife], at home, at that
+house of theirs.
+\ref Brothers.090
+\tx kɔ  ka  ti        pɛn ku     kan       kɔm rumrɯŋ nɔ  kah
+\mb kɔ  ka  ti        pɛn ku     kan       kɔm rumrɯŋ nɔ  kah
+\ge then 3du main.part be   change situation many wealth   that emphasis.marker
+\ps CONJ PRO MKR       COP  V      N         ADV  N        DEM  PRT
+
+\ft Then they became in that situation of [having] much wealth.
+\ref Brothers.091
+\tx ka  ti        mɔ       lut      ka  ti        sɔmti kana       kui  ai  kah
+\mb ka  ti        mɔ       lut      ka  ti        sɔmti kana       kui  ai  kah
+\ge 3du main.part just.then suddenly 3du main.part ***    everything have *** emphasis.marker
+\ps PRO MKR       CONJ      ADV      PRO MKR       ***    INDEF      V    PRT PRT
+
+\ft They then suddenly they *** had everything.
+\ref Brothers.092
+\tx lat        ʔɤn ti        la  nɔ  ta   ka  ɯ   naŋ   ʔɯ sɛŋ          ʔɯ kasa     kuh    cɛao ʔa taŋ      lɛi lih     nɔk pukɔ  ʔɯ
+\mb lat        ʔɤn ti        la  nɔ  ta   ka  ɯ   naŋ   ʔɯ sɛŋ          ʔɯ kasa     kuh    cɛao ʔa taŋ      lɛi lih     nɔk pukɔ  ʔɯ
+\ge after that 3sg   main.part say that to   3du hey  person 1sg  heavenly.being 1sg  next.day get.up early 1du hortative then go.down see  friend 1sg
+\ps CONJ       PRO   MKR       V   DEM  PREP PRO EXCL N      PRO  N              PRO  ADV      V      ADV   PRO MKR       CONJ V       V    N      PRO
+
+\ft After that he said that to her, "Hey, my person, my angel,
+tomorrow let's get up early and then go down and see my friend."
+\ref Brothers.093
+\tx ʔɤn ti        am      ʔɤn lat jɤ kujo
+\mb ʔɤn ti        am      ʔɤn lat jɤ kujo
+\ge 3sg   main.part whether 3sg   IRR do  matter
+\ps PRO   MKR       CONJ    PRO   AUX V   N
+
+\ft "As for him, whether he is doing [well or not]."
+\ref Brothers.094
+\tx ɛn  na       ʔɯ ti        mɤt         ɯ
+\mb ɛn  na       ʔɯ ti        mɤt         ɯ
+\ge this topiclzr 1sg  main.part pass.through 1sg
+\ps PRO  PRT      PRO  MKR       V            CLI
+
+\ft "This [trouble], I have passed through [it]."
+\ref Brothers.095
+\tx som  kɔ  kʰai  kui  tɯ
+\mb som  kɔ  kʰai  kui  tɯ
+\ge rice then really have a.lot
+\ps N    CONJ ADV    V    ADV
+
+\ft "As for rice, [we] then really have a lot."
+\ref Brothers.096
+\tx kih  kɔ  kʰai  kui  tɯ
+\mb kih  kɔ  kʰai  kui  tɯ
+\ge salt then really have a.lot
+\ps N    CONJ ADV    V    ADV
+
+\ft "As for salt, [we] then really have a lot."
+\ref Brothers.097
+\tx kamɯi kɔ  kʰai  kui  tɯ
+\mb kamɯi kɔ  kʰai  kui  tɯ
+\ge money  then really have a.lot
+\ps N      CONJ ADV    V    ADV
+
+\ft "As for money, [we] then really have a lot."
+\ref Brothers.098
+\tx kʰam        kɔ  kʰai  kui  tɯ   la  ɤn nɔ
+\mb kʰam        kɔ  kʰai  kui  tɯ   la  ɤn nɔ
+\ge silver.coins then really have a.lot say 3sg that
+\ps N            CONJ ADV    V    ADV   V   CLI DEM
+
+\ft "As for silver coins, [we] then really have a lot," he said that.
+\ref Brothers.099
+\tx ʔɤn ti        am      ʔɤn lat iŋ     lɛi  ti        ciaŋ patimat lat ti        jɤ kujo
+\mb ʔɤn ti        am      ʔɤn lat iŋ     lɛi  ti        ciaŋ patimat lat ti        jɤ kujo
+\ge 3sg   main.part whether 3sg   IRR go.back again main.part able  serve   IRR main.part do  matter
+\ps PRO   MKR       CONJ    PRO   AUX V       ADV   MKR       MOD   V       AUX MKR       V   N
+
+\ft "As for him, [see] whether he went back again and was able to
+serve and [how] is he doing?"
+\ref Brothers.100
+\tx am      ʔɤn lat mɤt         tok  ti        mɯn    ʔɤn am      un
+\mb am      ʔɤn lat mɤt         tok  ti        mɯn    ʔɤn am      un
+\ge whether 3sg   IRR pass.through poor main.part be.like 3sg   whether not
+\ps CONJ    PRO   AUX V            V    MKR       V       PRO   CONJ    NEG
+
+\ft "Whether he has passed through being poor like [me], has he or
+not?"
+\ref Brothers.101
+\tx kɔ ʔa pun      ti        hɤi kanap ti        hamhɛn na  ɛn  na  la  ɤn nɔ
+\mb kɔ ʔa pun      ti        hɤi kanap ti        hamhɛn na  ɛn  na  la  ɤn nɔ
+\ge *** 1du attained main.part go   labor main.part study   *** this *** say 3sg that
+\ps PRT PRO ASP      MKR       V    V     MKR       V       PRT DEM  PRT V   CLI DEM
+
+\ft "*** we went and labored and studied this," he said that.
+\ref Brothers.102
+\tx ka  lɛi  la  nɔ  ɤ    ɤ    kala kujo   ciao ʔɯ cai ʔɯ
+\mb ka  lɛi  la  nɔ  ɤ    ɤ    kala kujo   ciao ʔɯ cai ʔɯ
+\ge 3du again say that agree agree no   matter lord 1sg  man 1sg
+\ps PRO ADV   V   DEM  V     V     NEG  N      N    PRO  N   PRO
+
+\ft She again said that, "Okay, okay, no problem, my lord, my man."
+\ref Brothers.103
+\tx kasa     kuh    cɛao
+\mb kasa     kuh    cɛao
+\ge next.day get.up early
+\ps ADV      V      ADV
+
+\ft The next day [they] got up early.
+\ref Brothers.104
+\tx kuh    ka  kɔ  lat        ti        kuh    hɛn    kah
+\mb kuh    ka  kɔ  lat        ti        kuh    hɛn    kah
+\ge get.up 3du then after that main.part get.up prepare emphasis.marker
+\ps V      CLI CONJ CONJ       MKR       V      V       PRT
+
+\ft They got up then after that they got up and prepared.
+\ref Brothers.105
+\tx karɔŋ ti        nɔn na       ti        kuti
+\mb karɔŋ ti        nɔn na       ti        kuti
+\ge horse   main.part that topiclzr main.part one
+\ps N       MKR       DEM  PRT      MKR       NUM
+
+\ft That horse, it was [for] one [person].
+\ref Brothers.106
+\tx ka  kɔ  lat        pɔk
+\mb ka  kɔ  lat        pɔk
+\ge 3du then after that ride
+\ps PRO CONJ CONJ       V
+
+\ft They then after that rode.
+\ref Brothers.107
+\tx ka  lih     lih     hɯɪt
+\mb ka  lih     lih     hɯɪt
+\ge 3du go.down go.down arrive
+\ps PRO V       V       V
+
+\ft They went down and arrived.
+\ref Brothers.108
+\tx mɔ  kamɯɪn ailanam nɔn ka  kah             hak     ka  jɯŋ ka  ti        ɛn  pɔk    hɔk ka  juŋ kɔpʰɛ             jɤ ni   pɤnnɛ
+\mb mɔ  kamɯɪn ailanam nɔn ka  kah             hak     ka  jɯŋ ka  ti        ɛn  pɔk    hɔk ka  juŋ kɔpʰɛ             jɤ ni   pɤnnɛ
+\ge then wife     Ailanam that 3du emphasis.marker however 3du seem  3du main.part this sunning seed 3du at   round.shallow.basket do  this a.little
+\ps CONJ N        Nprop   DEM  PRO PRT             CONJ    PRO V     PRO MKR       DEM  V       N    *** PREP N                    V   PRO  ADV
+
+\ft Then that wife of Ailanam, she however, she, this one, seemed to
+be sunning seeds in a shallow basket, doing a few of these.
+\ref Brothers.109
+\tx lat        ʔɤn hɯɪt juŋ cɛŋ juŋ    kɛ la  ɤn nɔ  alɔ  la  ɤn nɔ
+\mb lat        ʔɤn hɯɪt juŋ cɛŋ juŋ    kɛ la  ɤn nɔ  alɔ  la  ɤn nɔ
+\ge after that 3sg   arrive at   side  village 3pl say 3sg that oh.no say 3sg that
+\ps CONJ       PRO   V      PREP LZN   N       PRO V   CLI DEM  EXCL  V   CLI DEM
+
+\ft After that he arrived beside their village and he said that, "Oh no!"
+he said that.
+\ref Brothers.110
+\tx pukɔ  ʔɯ tɛ ʔɤn jɯŋ ti        pɛn ku          jin   ku          joŋ  jɤ nɔ  la  ɤn nɔ
+\mb pukɔ  ʔɯ tɛ ʔɤn jɯŋ ti        pɛn ku          jin   ku          joŋ  jɤ nɔ  la  ɤn nɔ
+\ge friend 1sg  REM 3sg   seem  main.part be   nominalizer quiet nominalizer quiet do  that say 3sg that
+\ps N      PRO  DEM PRO   V     MKR       COP  PRT         V     PRT         V     V   DEM  V   CLI DEM
+
+\ft "My friend over there, he seems to be quiet and inactive, doing
+that," he said that.
+\ref Brothers.111
+\tx am      ʔɤn jɯŋ ti        mei    patimat ta   ti        jɤ kujo   la  ɤn ni
+\mb am      ʔɤn jɯŋ ti        mei    patimat ta   ti        jɤ kujo   la  ɤn ni
+\ge whether 3sg   seem  main.part return serve   to   main.part do  matter say 3sg this
+\ps CONJ    PRO   V     MKR       V      V       PREP MKR       V   N      V   CLI DEM
+
+\ft "Whether he seems to have returned and served - [how] is he
+doing?," he said this.
+\ref Brothers.112
+\tx jɯŋ hun ti        un  jaŋ       ku          la  parasi la  ɤn nɔ
+\mb jɯŋ hun ti        un  jaŋ       ku          la  parasi la  ɤn nɔ
+\ge seem  *** main.part not be.same.as nominalizer say Parasi say 3sg that
+\ps V     *** MKR       NEG V          PRT         V   Nprop  V   CLI DEM
+
+\ft "[He] seems like it is not the same as Parasi's words" he said that.
+\ref Brothers.113
+\tx pɔk ka  karɔŋ ti        nɔ  na       lɛcʰ kavɤi ka  kɔpʰɛ             nɔ  na
+\mb pɔk ka  karɔŋ ti        nɔ  na       lɛcʰ kavɤi ka  kɔpʰɛ             nɔ  na
+\ge ride 3du horse   main.part that topiclzr go.in  stomp  3du round.shallow.basket that topiclzr
+\ps V    CLI N       MKR       DEM  PRT      V      V      CLI N                    DEM  PRT
+
+\ft Those horses they were riding, they went in and stomped on those
+shallow baskets.
+\ref Brothers.114
+\tx kɔm      ka  jɤ ti        ni   kʰai aŋ    jaŋ       lɪk
+\mb kɔm      ka  jɤ ti        ni   kʰai aŋ    jaŋ       lɪk
+\ge just.then 3du do  main.part this very  stupid be.same.as pig
+\ps CONJ      PRO V   MKR       DEM  ADV   Vst    V          N
+
+\ft Just then she [the bad wife] did this, "[You are] very stupid like a
+pig!"
+\ref Brothers.115
+\tx kʰai aŋ    jaŋ       soʔ
+\mb kʰai aŋ    jaŋ       soʔ
+\ge very  stupid be.same.as dog
+\ps ADV   Vst    V          N
+
+\ft "[You are] stupid like a dog!"
+\ref Brothers.116
+\tx kɔm ti        manna jaŋ       kɛ   jaŋ       kʰe
+\mb kɔm ti        manna jaŋ       kɛ   jaŋ       kʰe
+\ge ***  main.part bully be.same.as whore be.same.as prostitute
+\ps ***  MKR       V     V          N     V          N
+
+\ft "You bully [me] like [I am] a whore, like a prostitute!"
+\ref Brothers.117
+\tx kɔm ti        katɔŋ karɔŋ ka  nɔ  na         kɤt       ka  ti        pɛn kɛ   ɤc̚
+\mb kɔm ti        katɔŋ karɔŋ ka  nɔ  na         kɤt       ka  ti        pɛn kɛ   ɤc̚
+\ge ***  main.part head    horse   3du that possession everywhere 3du main.part be   whore complete
+\ps ***  MKR       N       N       PRO DEM  PRT        ADV        PRO MKR       COP  N     V
+
+\ft [On] those horses' heads were whores everywhere completely.
