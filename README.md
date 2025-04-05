@@ -1,5 +1,5 @@
 ---
-# TITLE: MULTI LINEAR SEARCH TOOL
+# MULTI LINEAR SEARCH TOOL
 ---
 # Files uploaded
 Below is an overview of the files uploaded
