@@ -50,7 +50,7 @@ Reprsent an individual token with various layers of information
     - ```matches(query:dict) -> bool```: Pass in a query dictionary as paramter and get back a boolean value indicating if the token matches the conditions specified in the query.
 
 ## Sentence Class
-Represents a sentence which encapsulates multiple instances of ```Token`` class and their interlinearised layers
+Represents a sentence which encapsulates multiple instances of ```Token``` class and their interlinearised layers
 - Attributes
     - ```id``` (str): ```ref``` tag in the raw text file to identify the sentence
 
