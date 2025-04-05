@@ -2,7 +2,14 @@
 # MULTI LINEAR SEARCH TOOL
 ---
 # Files uploaded
-Below is an overview of the files uploaded
+Below is an overview of the files uploaded. Please view the demo.py file for examples of the modules implementation and cli.py to access the tool on command line. simply run in terminal
+
+```
+python cli.py
+```
+
+no external packages need to be installed.
+
 ```
 assignment-makeup-PotatoKnight24/
 ├── data/
