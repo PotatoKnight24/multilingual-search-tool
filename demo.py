@@ -1,5 +1,5 @@
 """DEMO"""
-from multi_linear_search import Token, Sentence, Corpus
+from search_tool import Token, Sentence, Corpus
 
 # ===LOAD CORPUS FROM LOCAL FILE===
 # Create Corpus object for Text001 and load the data from Text001.txt

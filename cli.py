@@ -1,4 +1,4 @@
-from multi_linear_search import Token, Sentence, Corpus
+from search_tool import Token, Sentence, Corpus
 
 
 def parse_query(query_str):

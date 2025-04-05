@@ -1,5 +1,5 @@
 ---
-# TITLE: MULTI LINEAR SEARCH TOOL
+# TITLE: MULTI LINGUAL MULTI LAYER SEARCH TOOL
 ---
 # Files uploaded
 Below is an overview of the files uploaded
@@ -10,10 +10,10 @@ assignment-makeup-PotatoKnight24/
 │   ├── Text002.txt
 ├── example.txt -->
 ├── README --> Writeup
-├── cli.py --> Command line interface for the multilinear search tool
+├── cli.py --> Command line interface for the search tool
 ├── demo.py --> Demo script for how to use the tool in code
 ├── project1.py 
-├── multi_linear_search.py --> Main code containing core logic of the tool
+├── search_tool.py --> Main code containing core logic of the tool
 ├── LICENSE.txt
 ├── REQUIREMENTS_README.md --> Original README file
 ```
