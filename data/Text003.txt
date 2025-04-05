@@ -1,0 +1,28 @@
+\_sh v3.0  400  Text
+
+\id Bulang Mountain Trip
+
+\ref Trip.001
+\tx sɪp hok hao  ɔn  a   ɯtti ila     daniɛn siaohə ɛn iŋ      laha ti  juŋ
+\mb sɪp hok hao  ɔn  a   ɯtti ila     daniɛn siaohə ɛn iŋ      laha ti  juŋ
+\ge ten  six date that ?   1sg   Rebecca Danny   Ben     1pl v.motion play ?   locative
+\ps NUM  NUM N    DEM  PRT PRO   Nprop   Nprop   Nprop   PRO Vmot     V    PRO PREP
+
+\tx nja  ɛ
+\mb nja  ɛ
+\ge home 1pl
+\ps N    PRO
+\ft On the 16th, Rebecca, Danny, and Ben went to play at my home.
+\ref Trip.002
+\tx hɯɪt   ɛ  juŋ     meŋhai o     li̤     juŋ     kala̤ tɤi ɤ  tɯ
+\mb hɯɪt   ɛ  juŋ     meŋhai o     li̤     juŋ     kala̤ tɤi ɤ  tɯ
+\ge v.motion 1pl locative Menghai first V.motion locative street buy  ?   vegetable
+\ps Vmot     PRO PREP     Nprop   ADV   Vmot     PREP     N      V    PRT N
+
+\tx pʰik  pʰujtadʒɔŋ pʰikkʰɛu a   mɔ  lei  ti  tɤi pɔən
+\mb pʰik  pʰujtadʒɔŋ pʰikkʰɛu a   mɔ  lei  ti  tɤi pɔən
+\ge pepper xiao.mi.la     bell.pepper ?   ?    conj ?   buy  meat
+\ps N      N              N           PRT CONJ CONJ PRO V    N
+
+\ft First we went to Menghai, went to the market to buy vegetables, peppers, xiao mi la, bell peppers, and
+then we went to buy meat.
