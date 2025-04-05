@@ -3,7 +3,7 @@
 ---
 # Files uploaded
 Below is an overview of the files uploaded. 
-Please view the ```demo.py``` file for examples of the modules implementation and `cli.py``` to access the tool on command line. simply run in terminal
+Please view the ```demo.py``` file for examples of the modules implementation and ```cli.py``` to access the tool on command line. simply run in terminal
 
 ```
 python cli.py
