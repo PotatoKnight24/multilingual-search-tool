@@ -2,7 +2,15 @@
 # TITLE: MULTI LINGUAL MULTI LAYER SEARCH TOOL
 ---
 # Files uploaded
-Below is an overview of the files uploaded
+Below is an overview of the files uploaded. 
+Please view the ```demo.py``` file for examples of the modules implementation and ```cli.py``` to access the tool on command line. simply run in terminal
+
+```
+python cli.py
+```
+
+no external packages need to be installed.
+
 ```
 assignment-makeup-PotatoKnight24/
 ├── data/
@@ -50,7 +58,7 @@ Reprsent an individual token with various layers of information
     - ```matches(query:dict) -> bool```: Pass in a query dictionary as paramter and get back a boolean value indicating if the token matches the conditions specified in the query.
 
 ## Sentence Class
-Represents a sentence which encapsulates multiple instances of ```Token`` class and their interlinearised layers
+Represents a sentence which encapsulates multiple instances of ```Token``` class and their interlinearised layers
 - Attributes
     - ```id``` (str): ```ref``` tag in the raw text file to identify the sentence
 
@@ -74,9 +82,9 @@ Represents a sentence which encapsulates multiple instances of ```Token`` class 
 
     - ```search(query:dict) --> list[Token]```: Retrieves a list of tokens in the sentence that match the queryied condition, None if nothing found, a message is printed.
 
-    - ```sequence_search(layer:str, sequence:list[str]) --> list[tokens]```: Retrieves a list of tokens that matches in order, the queried sequence on the queried layer. Returns a nested list, each element in the outer list represente one occurence of the sequence, each element in the innerlist represents a token in the matched sequence.
+    - ```sequence_search(layer:str, sequence:list[str]) --> list[list[tokens]]```: Retrieves a list of tokens that matches in order, the queried sequence on the queried layer. Returns a nested list, each element in the outer list represente one occurence of the sequence, each element in the innerlist represents a token in the matched sequence.
 
-    - ```backward_context_search(target_query: dict, predecessor_query: dict, successor_query: dict) --> list``` Conducts a context search for tokens that satisfy a target query, with optional checks on the preceding and succeeding tokens. (eg. search for tokens that have the text 'kati', that are succeeded by tokens of POS 'V', preceeded by tokens of gloss 'buy) Returns a nested list, each element in the outer list represente one occurence of the queried context, each element in the innerlist represents a token in the matched context.
+    - ```backward_context_search(target_query: dict, predecessor_query: dict, successor_query: dict) --> list[list[tokens]]``` Conducts a context search for tokens that satisfy a target query, with optional checks on the preceding and succeeding tokens. (eg. search for tokens that have the text 'kati', that are succeeded by tokens of POS 'V', preceeded by tokens of gloss 'buy) Returns a nested list, each element in the outer list represente one occurence of the queried context, each element in the innerlist represents a token in the matched context.
 
 ## Corpus Class
 Represents a corpus loaded from a raw text, itself encapsulating multiple instances of ```Sentence``` object.
