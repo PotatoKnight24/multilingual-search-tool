@@ -1,4 +1,3 @@
-import argparse
 from multi_linear_search import Token, Sentence, Corpus
 
 
@@ -91,13 +90,10 @@ def main():
                         print(f"Predecessor: {pred_val}, Target: {target_val}, Successor: {succ_val}")
             else:
                 print("No matching context found.")
-
         elif choice.lower() == "6":
             print("Bye")
             break
-
         else:
             print("Invalid choice. Please try again.")
 
-if __name__ == "__main__":
-    main()
+main()
